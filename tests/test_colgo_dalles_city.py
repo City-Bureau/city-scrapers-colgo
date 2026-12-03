@@ -103,7 +103,7 @@ def test_meeting(parsed_items):
     }
     assert item["description"].startswith(
         "City Council meetings are livestreamed and past video recordings are "
-        "available on this page:\nCity Council Livestream Links and Video Recordings "
+        "available on this page:\n\nCity Council Livestream Links and Video Recordings "
         "(https://www.thedalles.gov/government/meetings___agendas/index.php)"
     )
     assert item["source"] == (
@@ -140,7 +140,7 @@ def test_cancelled(parsed_items):
     assert item["title"] == "City Council Meeting"
     assert item["status"] == CANCELLED
     assert item["description"] == (
-        "This meeting is cancelled due to the Monday Holiday.\n"
+        "This meeting is cancelled due to the Monday Holiday.\n\n"
         "A Special Meeting will be held Tuesday, October 13th."
     )
 

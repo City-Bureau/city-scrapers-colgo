@@ -354,7 +354,7 @@ class DallesCityMixin(CityScrapersSpider, metaclass=DallesCityMixinMeta):
         lines = (re.sub(r"[ \t]+", " ", line).strip() for line in text.split("\n"))
         # "To view the agenda, click the "Read More" button below." refers to a
         # button on the city's calendar page
-        return "\n".join(
+        return "\n\n".join(
             line
             for line in lines
             if line and not re.search(r"click.*read more", line, flags=re.I)

@@ -1,22 +1,3 @@
-"""
-Tests for the White Salmon calendar host and failure reporting.
-
-A finished run with 0 meetings is an error when a request failed, the calendar
-listed no events, or followed meeting pages could not be parsed. When the
-calendar lists events but none match the spider (the Civil Service Commission
-has none), it is only a warning that does not reach Sentry.
-
-colgo_white_salmon_legacy_calendar_2026_10.html is
-https://legacywhitesalmonwa.teammunicode.com/calendar/month/2026-10
-?field_microsite_tid=All&field_microsite_tid_1=27 fetched on 2026-10-19. The same
-path on www.whitesalmonwa.gov now returns 404.
-
-The spiders now request field_microsite_tid_1=All and filter by meeting_keyword.
-The City Council filter (27) already lists the council, board and committee
-meetings, so the fixture still covers those spiders, but it has no Planning or
-Civil Service meetings, which only the "All" calendar adds.
-"""
-
 from os.path import dirname, join
 from unittest.mock import MagicMock
 
@@ -65,15 +46,21 @@ def _reported(spider):
     ]
 
 
-def test_start_requests_use_legacy_host_with_errback():
+def test_start_requests_fetch_civicplus_then_legacy():
     spider = _spider()
+    (civicplus,) = spider.start_requests()
+    assert civicplus.url == spider.civicplus_ical_url
+    assert civicplus.errback is not None
+    assert b"[" not in civicplus.headers["User-Agent"]
+
     with freeze_time("2026-10-19"):
-        requests = list(spider.start_requests())
+        requests = list(spider._civicplus_failed(MagicMock(value=Exception("404"))))
     assert len(requests) == 25
     assert all(r.url.startswith(f"{LEGACY_HOST}/calendar/month/") for r in requests)
     assert all(r.url.endswith("field_microsite_tid_1=All") for r in requests)
     assert all(r.errback is not None for r in requests)
     assert CALENDAR_URL in [r.url for r in requests]
+    assert spider._failed_requests == 1
 
 
 def test_live_legacy_calendar_yields_council_meetings():
@@ -133,7 +120,7 @@ def test_calendar_without_events_reports_error():
     spider._on_spider_closed(spider, "finished")
     errors = _reported(spider)
     assert len(errors) == 1
-    assert "calendar pages listed no events" in str(errors[0])
+    assert "legacy calendar listed no events" in str(errors[0])
     assert _warned(spider) == []
 
 
@@ -159,3 +146,44 @@ def test_failed_request_with_no_matching_meetings_reports_error():
     assert "1 failed request(s)" in str(errors[0])
     assert "0 meetings parsed" in str(errors[0])
     assert _warned(spider) == []
+
+
+def test_empty_legacy_calendar_reports_error_even_with_civicplus_meetings():
+    spider = _spider()
+    empty = HtmlResponse(url=CALENDAR_URL, body=b"<html><body></body></html>")
+    list(spider.parse(empty))
+    spider._meetings_parsed = 12
+    spider._on_spider_closed(spider, "finished")
+    (error,) = _reported(spider)
+    assert "legacy calendar listed no events" in str(error)
+
+
+def test_empty_civicplus_calendar_reports_error():
+    spider = _spider()
+    empty = HtmlResponse(
+        url=spider.civicplus_ical_url,
+        body=b"BEGIN:VCALENDAR\r\nVERSION:2.0\r\nEND:VCALENDAR\r\n",
+    )
+    with freeze_time("2026-10-19"):
+        assert len(list(spider.parse_civicplus(empty))) == 25
+    spider._meetings_parsed = 5
+    spider._on_spider_closed(spider, "finished")
+    (error,) = _reported(spider)
+    assert "CivicPlus calendar listed no events" in str(error)
+
+
+def test_civicplus_page_that_is_not_icalendar_is_a_failed_request():
+    spider = _spider()
+    page = HtmlResponse(url=spider.civicplus_ical_url, body=b"<html>404</html>")
+    with freeze_time("2026-10-19"):
+        assert len(list(spider.parse_civicplus(page))) == 25
+    assert spider._failed_requests == 1
+
+
+def test_sentry_report_is_logged_as_warning(caplog):
+    spider = _spider()
+    spider._request_failed(MagicMock(value=Exception("HTTP 404")))
+    spider._on_spider_closed(spider, "finished")
+    assert len(_reported(spider)) == 1
+    assert caplog.records
+    assert all(r.levelname == "WARNING" for r in caplog.records)

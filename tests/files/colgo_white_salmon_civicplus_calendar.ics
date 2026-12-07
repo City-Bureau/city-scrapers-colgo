@@ -1,0 +1,2109 @@
+BEGIN:VCALENDAR
+PRODID:iCalendar-Ruby
+VERSION:2.0
+X-WR-TIMEZONE:America/Los_Angeles
+BEGIN:VTIMEZONE
+TZID:America/Los_Angeles
+X-LIC-LOCATION:America/Los_Angeles
+BEGIN:STANDARD
+DTSTART:20241103T020000
+RRULE:FREQ=YEARLY;BYDAY=1SU;BYMONTH=11
+TZNAME:PST
+TZOFFSETFROM:-0700
+TZOFFSETTO:-0800
+END:STANDARD
+BEGIN:DAYLIGHT
+DTSTART:20250309T020000
+RRULE:FREQ=YEARLY;BYDAY=2SU;BYMONTH=3
+TZNAME:PDT
+TZOFFSETFROM:-0800
+TZOFFSETTO:-0700
+END:DAYLIGHT
+END:VTIMEZONE
+BEGIN:VEVENT
+DESCRIPTION:The City Operations Committee supports the effective delivery o
+ f essential municipal services and the long-term stewardship of public inf
+ rastructure by reviewing operational needs and advising the City Council o
+ n matters related to parks\, transportation\, water and wastewater utiliti
+ es\, public health and sanitation\, and public safety. https://www.whitesa
+ lmonwa.gov/calendar.aspx?EID=798
+DTEND;TZID=America/Los_Angeles:20271228T173000
+DTSTAMP;TZID=America/Los_Angeles:20261202T071042
+DTSTART;TZID=America/Los_Angeles:20271228T163000
+LAST-MODIFIED;TZID=America/Los_Angeles:20261202T071042
+LOCATION:White Salmon City Hall - 100 N. Main Avenue  White Salmon WA 98672
+SEQUENCE:0
+SUMMARY:City Operations Committee
+UID:798
+URL:/common/modules/iCalendar/iCalendar.aspx?feed=calendar&catID=23
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:The Personnel & Finance Committee supports the City’s fiscal 
+ health and responsible stewardship of public resources by reviewing propos
+ ed budgets\, advising the City Council on financial affairs and budget-rel
+ ated personnel matters\, and making recommendations to inform sound fiscal
+  decision-making. https://www.whitesalmonwa.gov/calendar.aspx?EID=785
+DTEND;TZID=America/Los_Angeles:20271227T170000
+DTSTAMP;TZID=America/Los_Angeles:20261202T070900
+DTSTART;TZID=America/Los_Angeles:20271227T160000
+LAST-MODIFIED;TZID=America/Los_Angeles:20261202T070900
+LOCATION:Virtual -   White Salmon WA 98672
+SEQUENCE:0
+SUMMARY:Personnel & Finance Committee
+UID:785
+URL:/common/modules/iCalendar/iCalendar.aspx?feed=calendar&catID=23
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:The Planning Commission guides White Salmon’s long-term growt
+ h and development by reviewing and recommending updates to the Comprehensi
+ ve Plan\, land use regulations\, and development policies that promote ord
+ erly growth\, protect community character\, and advance the community’s 
+ vision for the future. https://www.whitesalmonwa.gov/calendar.aspx?EID=848
+DTEND;TZID=America/Los_Angeles:20271222T193000
+DTSTAMP;TZID=America/Los_Angeles:20261202T072504
+DTSTART;TZID=America/Los_Angeles:20271222T173000
+LAST-MODIFIED;TZID=America/Los_Angeles:20261202T072504
+LOCATION:White Salmon Council Chambers - 119 NE Church Street  White Salmon
+  WA 98672
+SEQUENCE:0
+SUMMARY:Planning Commission Meeting
+UID:848
+URL:/common/modules/iCalendar/iCalendar.aspx?feed=calendar&catID=23
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:The CityLAB Board harnesses community knowledge\, creativity\, 
+ and diverse perspectives to advise the City Council on policies and initia
+ tives that advance White Salmon’s long-term vision\, with particular emp
+ hasis on climate action\, environmental sustainability\, equity\, inclusiv
+ ity\, and fostering an age-friendly community. https://www.whitesalmonwa.g
+ ov/calendar.aspx?EID=772
+DTEND;TZID=America/Los_Angeles:20271220T190000
+DTSTAMP;TZID=America/Los_Angeles:20261202T070714
+DTSTART;TZID=America/Los_Angeles:20271220T180000
+LAST-MODIFIED;TZID=America/Los_Angeles:20261202T070714
+LOCATION:White Salmon City Hall - 100 N. Main Avenue  White Salmon WA 98672
+SEQUENCE:0
+SUMMARY:CityLAB Board
+UID:772
+URL:/common/modules/iCalendar/iCalendar.aspx?feed=calendar&catID=23
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:The Community Development Committee works to enhance White Salm
+ on’s economic vitality\, cultural vibrancy\, and quality of life by iden
+ tifying opportunities and advising the City Council and Planning Commissio
+ n on matters related to tourism\, business development\, public property\,
+  arts and culture\, and community engagement. https://www.whitesalmonwa.go
+ v/calendar.aspx?EID=759
+DTEND;TZID=America/Los_Angeles:20271220T180000
+DTSTAMP;TZID=America/Los_Angeles:20261202T070512
+DTSTART;TZID=America/Los_Angeles:20271220T170000
+LAST-MODIFIED;TZID=America/Los_Angeles:20261202T070512
+LOCATION:White Salmon City Hall - 100 N. Main Avenue  White Salmon WA 98672
+SEQUENCE:0
+SUMMARY:Community Development Committee
+UID:759
+URL:/common/modules/iCalendar/iCalendar.aspx?feed=calendar&catID=23
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:The City of White Salmon invites the public to attend City Coun
+ cil meetings\, either in person or via Zoom teleconference. Meeting detail
+ s including virtual attendance information will be posted closer to the me
+ eting date\, in compliance with RCW 42.30.077 \n \n https://www.whitesalmo
+ nwa.gov/calendar.aspx?EID=811
+DTEND;TZID=America/Los_Angeles:20271215T200000
+DTSTAMP;TZID=America/Los_Angeles:20261202T071641
+DTSTART;TZID=America/Los_Angeles:20271215T180000
+LAST-MODIFIED;TZID=America/Los_Angeles:20261202T071641
+LOCATION:White Salmon Council Chambers - 119 NE Church Street  White Salmon
+  WA 98672
+SEQUENCE:0
+SUMMARY:City Council Regular Meeting
+UID:811
+URL:/common/modules/iCalendar/iCalendar.aspx?feed=calendar&catID=23
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:The Tree Board works to preserve and enhance White Salmon’s c
+ ommunity forest through planning for the protection\, planting\, maintenan
+ ce\, and responsible management of trees and shrubs in public spaces\, and
+  advises the City Council on tree-related policies and practices. https://
+ www.whitesalmonwa.gov/calendar.aspx?EID=746
+DTEND;TZID=America/Los_Angeles:20271213T170000
+DTSTAMP;TZID=America/Los_Angeles:20261202T070148
+DTSTART;TZID=America/Los_Angeles:20271213T160000
+LAST-MODIFIED;TZID=America/Los_Angeles:20261202T070148
+LOCATION:White Salmon City Hall - 100 N. Main Avenue  White Salmon WA 98672
+SEQUENCE:0
+SUMMARY:Tree Board
+UID:746
+URL:/common/modules/iCalendar/iCalendar.aspx?feed=calendar&catID=23
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:The Planning Commission guides White Salmon’s long-term growt
+ h and development by reviewing and recommending updates to the Comprehensi
+ ve Plan\, land use regulations\, and development policies that promote ord
+ erly growth\, protect community character\, and advance the community’s 
+ vision for the future.  https://www.whitesalmonwa.gov/calendar.aspx?EID=83
+ 6
+DTEND;TZID=America/Los_Angeles:20271208T193000
+DTSTAMP;TZID=America/Los_Angeles:20261202T072339
+DTSTART;TZID=America/Los_Angeles:20271208T173000
+LAST-MODIFIED;TZID=America/Los_Angeles:20261202T072339
+LOCATION:White Salmon Council Chambers - 119 NE Church Street  White Salmon
+  WA 98672
+SEQUENCE:0
+SUMMARY:Planning Commission Meeting
+UID:836
+URL:/common/modules/iCalendar/iCalendar.aspx?feed=calendar&catID=23
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION: https://www.whitesalmonwa.gov/calendar.aspx?EID=733
+DTEND;TZID=America/Los_Angeles:20271202T170000
+DTSTAMP;TZID=America/Los_Angeles:20261202T065853
+DTSTART;TZID=America/Los_Angeles:20271202T160000
+LAST-MODIFIED;TZID=America/Los_Angeles:20261202T065853
+LOCATION:White Salmon City Hall - 100 N. Main Avenue  White Salmon WA 98672
+SEQUENCE:0
+SUMMARY:Wildfire & Emergency Preparedness Committee
+UID:733
+URL:/common/modules/iCalendar/iCalendar.aspx?feed=calendar&catID=23
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:The City of White Salmon invites the public to attend City Coun
+ cil meetings\, either in person or via Zoom teleconference. Meeting detail
+ s including virtual attendance information will be posted closer to the me
+ eting date\, in compliance with RCW 42.30.077 https://www.whitesalmonwa.go
+ v/calendar.aspx?EID=823
+DTEND;TZID=America/Los_Angeles:20271201T200000
+DTSTAMP;TZID=America/Los_Angeles:20261202T071834
+DTSTART;TZID=America/Los_Angeles:20271201T180000
+LAST-MODIFIED;TZID=America/Los_Angeles:20261202T071834
+LOCATION:White Salmon Council Chambers - 119 NE Church Street  White Salmon
+  WA 98672
+SEQUENCE:0
+SUMMARY:City Council Regular Meeting
+UID:823
+URL:/common/modules/iCalendar/iCalendar.aspx?feed=calendar&catID=23
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:The Planning Commission guides White Salmon’s long-term growt
+ h and development by reviewing and recommending updates to the Comprehensi
+ ve Plan\, land use regulations\, and development policies that promote ord
+ erly growth\, protect community character\, and advance the community’s 
+ vision for the future. https://www.whitesalmonwa.gov/calendar.aspx?EID=847
+DTEND;TZID=America/Los_Angeles:20271124T193000
+DTSTAMP;TZID=America/Los_Angeles:20261202T072504
+DTSTART;TZID=America/Los_Angeles:20271124T173000
+LAST-MODIFIED;TZID=America/Los_Angeles:20261202T072504
+LOCATION:White Salmon Council Chambers - 119 NE Church Street  White Salmon
+  WA 98672
+SEQUENCE:0
+SUMMARY:Planning Commission Meeting
+UID:847
+URL:/common/modules/iCalendar/iCalendar.aspx?feed=calendar&catID=23
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:The City Operations Committee supports the effective delivery o
+ f essential municipal services and the long-term stewardship of public inf
+ rastructure by reviewing operational needs and advising the City Council o
+ n matters related to parks\, transportation\, water and wastewater utiliti
+ es\, public health and sanitation\, and public safety. https://www.whitesa
+ lmonwa.gov/calendar.aspx?EID=797
+DTEND;TZID=America/Los_Angeles:20271123T173000
+DTSTAMP;TZID=America/Los_Angeles:20261202T071042
+DTSTART;TZID=America/Los_Angeles:20271123T163000
+LAST-MODIFIED;TZID=America/Los_Angeles:20261202T071042
+LOCATION:White Salmon City Hall - 100 N. Main Avenue  White Salmon WA 98672
+SEQUENCE:0
+SUMMARY:City Operations Committee
+UID:797
+URL:/common/modules/iCalendar/iCalendar.aspx?feed=calendar&catID=23
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:The Personnel & Finance Committee supports the City’s fiscal 
+ health and responsible stewardship of public resources by reviewing propos
+ ed budgets\, advising the City Council on financial affairs and budget-rel
+ ated personnel matters\, and making recommendations to inform sound fiscal
+  decision-making. https://www.whitesalmonwa.gov/calendar.aspx?EID=784
+DTEND;TZID=America/Los_Angeles:20271122T170000
+DTSTAMP;TZID=America/Los_Angeles:20261202T070900
+DTSTART;TZID=America/Los_Angeles:20271122T160000
+LAST-MODIFIED;TZID=America/Los_Angeles:20261202T070900
+LOCATION:Virtual -   White Salmon WA 98672
+SEQUENCE:0
+SUMMARY:Personnel & Finance Committee
+UID:784
+URL:/common/modules/iCalendar/iCalendar.aspx?feed=calendar&catID=23
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:The City of White Salmon invites the public to attend City Coun
+ cil meetings\, either in person or via Zoom teleconference. Meeting detail
+ s including virtual attendance information will be posted closer to the me
+ eting date\, in compliance with RCW 42.30.077 \n \n https://www.whitesalmo
+ nwa.gov/calendar.aspx?EID=810
+DTEND;TZID=America/Los_Angeles:20271117T200000
+DTSTAMP;TZID=America/Los_Angeles:20261202T071641
+DTSTART;TZID=America/Los_Angeles:20271117T180000
+LAST-MODIFIED;TZID=America/Los_Angeles:20261202T071641
+LOCATION:White Salmon Council Chambers - 119 NE Church Street  White Salmon
+  WA 98672
+SEQUENCE:0
+SUMMARY:City Council Regular Meeting
+UID:810
+URL:/common/modules/iCalendar/iCalendar.aspx?feed=calendar&catID=23
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:The CityLAB Board harnesses community knowledge\, creativity\, 
+ and diverse perspectives to advise the City Council on policies and initia
+ tives that advance White Salmon’s long-term vision\, with particular emp
+ hasis on climate action\, environmental sustainability\, equity\, inclusiv
+ ity\, and fostering an age-friendly community. https://www.whitesalmonwa.g
+ ov/calendar.aspx?EID=771
+DTEND;TZID=America/Los_Angeles:20271115T190000
+DTSTAMP;TZID=America/Los_Angeles:20261202T070714
+DTSTART;TZID=America/Los_Angeles:20271115T180000
+LAST-MODIFIED;TZID=America/Los_Angeles:20261202T070714
+LOCATION:White Salmon City Hall - 100 N. Main Avenue  White Salmon WA 98672
+SEQUENCE:0
+SUMMARY:CityLAB Board
+UID:771
+URL:/common/modules/iCalendar/iCalendar.aspx?feed=calendar&catID=23
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:The Community Development Committee works to enhance White Salm
+ on’s economic vitality\, cultural vibrancy\, and quality of life by iden
+ tifying opportunities and advising the City Council and Planning Commissio
+ n on matters related to tourism\, business development\, public property\,
+  arts and culture\, and community engagement. https://www.whitesalmonwa.go
+ v/calendar.aspx?EID=758
+DTEND;TZID=America/Los_Angeles:20271115T180000
+DTSTAMP;TZID=America/Los_Angeles:20261202T070512
+DTSTART;TZID=America/Los_Angeles:20271115T170000
+LAST-MODIFIED;TZID=America/Los_Angeles:20261202T070512
+LOCATION:White Salmon City Hall - 100 N. Main Avenue  White Salmon WA 98672
+SEQUENCE:0
+SUMMARY:Community Development Committee
+UID:758
+URL:/common/modules/iCalendar/iCalendar.aspx?feed=calendar&catID=23
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:The Planning Commission guides White Salmon’s long-term growt
+ h and development by reviewing and recommending updates to the Comprehensi
+ ve Plan\, land use regulations\, and development policies that promote ord
+ erly growth\, protect community character\, and advance the community’s 
+ vision for the future.  https://www.whitesalmonwa.gov/calendar.aspx?EID=83
+ 5
+DTEND;TZID=America/Los_Angeles:20271110T193000
+DTSTAMP;TZID=America/Los_Angeles:20261202T072339
+DTSTART;TZID=America/Los_Angeles:20271110T173000
+LAST-MODIFIED;TZID=America/Los_Angeles:20261202T072339
+LOCATION:White Salmon Council Chambers - 119 NE Church Street  White Salmon
+  WA 98672
+SEQUENCE:0
+SUMMARY:Planning Commission Meeting
+UID:835
+URL:/common/modules/iCalendar/iCalendar.aspx?feed=calendar&catID=23
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:The Tree Board works to preserve and enhance White Salmon’s c
+ ommunity forest through planning for the protection\, planting\, maintenan
+ ce\, and responsible management of trees and shrubs in public spaces\, and
+  advises the City Council on tree-related policies and practices. https://
+ www.whitesalmonwa.gov/calendar.aspx?EID=745
+DTEND;TZID=America/Los_Angeles:20271108T170000
+DTSTAMP;TZID=America/Los_Angeles:20261202T070148
+DTSTART;TZID=America/Los_Angeles:20271108T160000
+LAST-MODIFIED;TZID=America/Los_Angeles:20261202T070148
+LOCATION:White Salmon City Hall - 100 N. Main Avenue  White Salmon WA 98672
+SEQUENCE:0
+SUMMARY:Tree Board
+UID:745
+URL:/common/modules/iCalendar/iCalendar.aspx?feed=calendar&catID=23
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION: https://www.whitesalmonwa.gov/calendar.aspx?EID=732
+DTEND;TZID=America/Los_Angeles:20271104T170000
+DTSTAMP;TZID=America/Los_Angeles:20261202T065853
+DTSTART;TZID=America/Los_Angeles:20271104T160000
+LAST-MODIFIED;TZID=America/Los_Angeles:20261202T065853
+LOCATION:White Salmon City Hall - 100 N. Main Avenue  White Salmon WA 98672
+SEQUENCE:0
+SUMMARY:Wildfire & Emergency Preparedness Committee
+UID:732
+URL:/common/modules/iCalendar/iCalendar.aspx?feed=calendar&catID=23
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:The City of White Salmon invites the public to attend City Coun
+ cil meetings\, either in person or via Zoom teleconference. Meeting detail
+ s including virtual attendance information will be posted closer to the me
+ eting date\, in compliance with RCW 42.30.077 https://www.whitesalmonwa.go
+ v/calendar.aspx?EID=822
+DTEND;TZID=America/Los_Angeles:20271103T200000
+DTSTAMP;TZID=America/Los_Angeles:20261202T071834
+DTSTART;TZID=America/Los_Angeles:20271103T180000
+LAST-MODIFIED;TZID=America/Los_Angeles:20261202T071834
+LOCATION:White Salmon Council Chambers - 119 NE Church Street  White Salmon
+  WA 98672
+SEQUENCE:0
+SUMMARY:City Council Regular Meeting
+UID:822
+URL:/common/modules/iCalendar/iCalendar.aspx?feed=calendar&catID=23
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:The Planning Commission guides White Salmon’s long-term growt
+ h and development by reviewing and recommending updates to the Comprehensi
+ ve Plan\, land use regulations\, and development policies that promote ord
+ erly growth\, protect community character\, and advance the community’s 
+ vision for the future. https://www.whitesalmonwa.gov/calendar.aspx?EID=846
+DTEND;TZID=America/Los_Angeles:20271027T193000
+DTSTAMP;TZID=America/Los_Angeles:20261202T072504
+DTSTART;TZID=America/Los_Angeles:20271027T173000
+LAST-MODIFIED;TZID=America/Los_Angeles:20261202T072504
+LOCATION:White Salmon Council Chambers - 119 NE Church Street  White Salmon
+  WA 98672
+SEQUENCE:0
+SUMMARY:Planning Commission Meeting
+UID:846
+URL:/common/modules/iCalendar/iCalendar.aspx?feed=calendar&catID=23
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:The City Operations Committee supports the effective delivery o
+ f essential municipal services and the long-term stewardship of public inf
+ rastructure by reviewing operational needs and advising the City Council o
+ n matters related to parks\, transportation\, water and wastewater utiliti
+ es\, public health and sanitation\, and public safety. https://www.whitesa
+ lmonwa.gov/calendar.aspx?EID=796
+DTEND;TZID=America/Los_Angeles:20271026T173000
+DTSTAMP;TZID=America/Los_Angeles:20261202T071042
+DTSTART;TZID=America/Los_Angeles:20271026T163000
+LAST-MODIFIED;TZID=America/Los_Angeles:20261202T071042
+LOCATION:White Salmon City Hall - 100 N. Main Avenue  White Salmon WA 98672
+SEQUENCE:0
+SUMMARY:City Operations Committee
+UID:796
+URL:/common/modules/iCalendar/iCalendar.aspx?feed=calendar&catID=23
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:The Personnel & Finance Committee supports the City’s fiscal 
+ health and responsible stewardship of public resources by reviewing propos
+ ed budgets\, advising the City Council on financial affairs and budget-rel
+ ated personnel matters\, and making recommendations to inform sound fiscal
+  decision-making. https://www.whitesalmonwa.gov/calendar.aspx?EID=783
+DTEND;TZID=America/Los_Angeles:20271025T170000
+DTSTAMP;TZID=America/Los_Angeles:20261202T070900
+DTSTART;TZID=America/Los_Angeles:20271025T160000
+LAST-MODIFIED;TZID=America/Los_Angeles:20261202T070900
+LOCATION:Virtual -   White Salmon WA 98672
+SEQUENCE:0
+SUMMARY:Personnel & Finance Committee
+UID:783
+URL:/common/modules/iCalendar/iCalendar.aspx?feed=calendar&catID=23
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:The City of White Salmon invites the public to attend City Coun
+ cil meetings\, either in person or via Zoom teleconference. Meeting detail
+ s including virtual attendance information will be posted closer to the me
+ eting date\, in compliance with RCW 42.30.077 \n \n https://www.whitesalmo
+ nwa.gov/calendar.aspx?EID=809
+DTEND;TZID=America/Los_Angeles:20271020T200000
+DTSTAMP;TZID=America/Los_Angeles:20261202T071641
+DTSTART;TZID=America/Los_Angeles:20271020T180000
+LAST-MODIFIED;TZID=America/Los_Angeles:20261202T071641
+LOCATION:White Salmon Council Chambers - 119 NE Church Street  White Salmon
+  WA 98672
+SEQUENCE:0
+SUMMARY:City Council Regular Meeting
+UID:809
+URL:/common/modules/iCalendar/iCalendar.aspx?feed=calendar&catID=23
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:The CityLAB Board harnesses community knowledge\, creativity\, 
+ and diverse perspectives to advise the City Council on policies and initia
+ tives that advance White Salmon’s long-term vision\, with particular emp
+ hasis on climate action\, environmental sustainability\, equity\, inclusiv
+ ity\, and fostering an age-friendly community. https://www.whitesalmonwa.g
+ ov/calendar.aspx?EID=770
+DTEND;TZID=America/Los_Angeles:20271018T190000
+DTSTAMP;TZID=America/Los_Angeles:20261202T070714
+DTSTART;TZID=America/Los_Angeles:20271018T180000
+LAST-MODIFIED;TZID=America/Los_Angeles:20261202T070714
+LOCATION:White Salmon City Hall - 100 N. Main Avenue  White Salmon WA 98672
+SEQUENCE:0
+SUMMARY:CityLAB Board
+UID:770
+URL:/common/modules/iCalendar/iCalendar.aspx?feed=calendar&catID=23
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:The Community Development Committee works to enhance White Salm
+ on’s economic vitality\, cultural vibrancy\, and quality of life by iden
+ tifying opportunities and advising the City Council and Planning Commissio
+ n on matters related to tourism\, business development\, public property\,
+  arts and culture\, and community engagement. https://www.whitesalmonwa.go
+ v/calendar.aspx?EID=757
+DTEND;TZID=America/Los_Angeles:20271018T180000
+DTSTAMP;TZID=America/Los_Angeles:20261202T070512
+DTSTART;TZID=America/Los_Angeles:20271018T170000
+LAST-MODIFIED;TZID=America/Los_Angeles:20261202T070512
+LOCATION:White Salmon City Hall - 100 N. Main Avenue  White Salmon WA 98672
+SEQUENCE:0
+SUMMARY:Community Development Committee
+UID:757
+URL:/common/modules/iCalendar/iCalendar.aspx?feed=calendar&catID=23
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:The Planning Commission guides White Salmon’s long-term growt
+ h and development by reviewing and recommending updates to the Comprehensi
+ ve Plan\, land use regulations\, and development policies that promote ord
+ erly growth\, protect community character\, and advance the community’s 
+ vision for the future.  https://www.whitesalmonwa.gov/calendar.aspx?EID=83
+ 4
+DTEND;TZID=America/Los_Angeles:20271013T193000
+DTSTAMP;TZID=America/Los_Angeles:20261202T072339
+DTSTART;TZID=America/Los_Angeles:20271013T173000
+LAST-MODIFIED;TZID=America/Los_Angeles:20261202T072339
+LOCATION:White Salmon Council Chambers - 119 NE Church Street  White Salmon
+  WA 98672
+SEQUENCE:0
+SUMMARY:Planning Commission Meeting
+UID:834
+URL:/common/modules/iCalendar/iCalendar.aspx?feed=calendar&catID=23
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:The Tree Board works to preserve and enhance White Salmon’s c
+ ommunity forest through planning for the protection\, planting\, maintenan
+ ce\, and responsible management of trees and shrubs in public spaces\, and
+  advises the City Council on tree-related policies and practices. https://
+ www.whitesalmonwa.gov/calendar.aspx?EID=744
+DTEND;TZID=America/Los_Angeles:20271011T170000
+DTSTAMP;TZID=America/Los_Angeles:20261202T070148
+DTSTART;TZID=America/Los_Angeles:20271011T160000
+LAST-MODIFIED;TZID=America/Los_Angeles:20261202T070148
+LOCATION:White Salmon City Hall - 100 N. Main Avenue  White Salmon WA 98672
+SEQUENCE:0
+SUMMARY:Tree Board
+UID:744
+URL:/common/modules/iCalendar/iCalendar.aspx?feed=calendar&catID=23
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION: https://www.whitesalmonwa.gov/calendar.aspx?EID=731
+DTEND;TZID=America/Los_Angeles:20271007T170000
+DTSTAMP;TZID=America/Los_Angeles:20261202T065853
+DTSTART;TZID=America/Los_Angeles:20271007T160000
+LAST-MODIFIED;TZID=America/Los_Angeles:20261202T065853
+LOCATION:White Salmon City Hall - 100 N. Main Avenue  White Salmon WA 98672
+SEQUENCE:0
+SUMMARY:Wildfire & Emergency Preparedness Committee
+UID:731
+URL:/common/modules/iCalendar/iCalendar.aspx?feed=calendar&catID=23
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:The City of White Salmon invites the public to attend City Coun
+ cil meetings\, either in person or via Zoom teleconference. Meeting detail
+ s including virtual attendance information will be posted closer to the me
+ eting date\, in compliance with RCW 42.30.077 https://www.whitesalmonwa.go
+ v/calendar.aspx?EID=821
+DTEND;TZID=America/Los_Angeles:20271006T200000
+DTSTAMP;TZID=America/Los_Angeles:20261202T071834
+DTSTART;TZID=America/Los_Angeles:20271006T180000
+LAST-MODIFIED;TZID=America/Los_Angeles:20261202T071834
+LOCATION:White Salmon Council Chambers - 119 NE Church Street  White Salmon
+  WA 98672
+SEQUENCE:0
+SUMMARY:City Council Regular Meeting
+UID:821
+URL:/common/modules/iCalendar/iCalendar.aspx?feed=calendar&catID=23
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:The City Operations Committee supports the effective delivery o
+ f essential municipal services and the long-term stewardship of public inf
+ rastructure by reviewing operational needs and advising the City Council o
+ n matters related to parks\, transportation\, water and wastewater utiliti
+ es\, public health and sanitation\, and public safety. https://www.whitesa
+ lmonwa.gov/calendar.aspx?EID=795
+DTEND;TZID=America/Los_Angeles:20270928T173000
+DTSTAMP;TZID=America/Los_Angeles:20261202T071042
+DTSTART;TZID=America/Los_Angeles:20270928T163000
+LAST-MODIFIED;TZID=America/Los_Angeles:20261202T071042
+LOCATION:White Salmon City Hall - 100 N. Main Avenue  White Salmon WA 98672
+SEQUENCE:0
+SUMMARY:City Operations Committee
+UID:795
+URL:/common/modules/iCalendar/iCalendar.aspx?feed=calendar&catID=23
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:The Personnel & Finance Committee supports the City’s fiscal 
+ health and responsible stewardship of public resources by reviewing propos
+ ed budgets\, advising the City Council on financial affairs and budget-rel
+ ated personnel matters\, and making recommendations to inform sound fiscal
+  decision-making. https://www.whitesalmonwa.gov/calendar.aspx?EID=782
+DTEND;TZID=America/Los_Angeles:20270927T170000
+DTSTAMP;TZID=America/Los_Angeles:20261202T070900
+DTSTART;TZID=America/Los_Angeles:20270927T160000
+LAST-MODIFIED;TZID=America/Los_Angeles:20261202T070900
+LOCATION:Virtual -   White Salmon WA 98672
+SEQUENCE:0
+SUMMARY:Personnel & Finance Committee
+UID:782
+URL:/common/modules/iCalendar/iCalendar.aspx?feed=calendar&catID=23
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:The Planning Commission guides White Salmon’s long-term growt
+ h and development by reviewing and recommending updates to the Comprehensi
+ ve Plan\, land use regulations\, and development policies that promote ord
+ erly growth\, protect community character\, and advance the community’s 
+ vision for the future. https://www.whitesalmonwa.gov/calendar.aspx?EID=845
+DTEND;TZID=America/Los_Angeles:20270922T193000
+DTSTAMP;TZID=America/Los_Angeles:20261202T072504
+DTSTART;TZID=America/Los_Angeles:20270922T173000
+LAST-MODIFIED;TZID=America/Los_Angeles:20261202T072504
+LOCATION:White Salmon Council Chambers - 119 NE Church Street  White Salmon
+  WA 98672
+SEQUENCE:0
+SUMMARY:Planning Commission Meeting
+UID:845
+URL:/common/modules/iCalendar/iCalendar.aspx?feed=calendar&catID=23
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:The CityLAB Board harnesses community knowledge\, creativity\, 
+ and diverse perspectives to advise the City Council on policies and initia
+ tives that advance White Salmon’s long-term vision\, with particular emp
+ hasis on climate action\, environmental sustainability\, equity\, inclusiv
+ ity\, and fostering an age-friendly community. https://www.whitesalmonwa.g
+ ov/calendar.aspx?EID=769
+DTEND;TZID=America/Los_Angeles:20270920T190000
+DTSTAMP;TZID=America/Los_Angeles:20261202T070714
+DTSTART;TZID=America/Los_Angeles:20270920T180000
+LAST-MODIFIED;TZID=America/Los_Angeles:20261202T070714
+LOCATION:White Salmon City Hall - 100 N. Main Avenue  White Salmon WA 98672
+SEQUENCE:0
+SUMMARY:CityLAB Board
+UID:769
+URL:/common/modules/iCalendar/iCalendar.aspx?feed=calendar&catID=23
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:The Community Development Committee works to enhance White Salm
+ on’s economic vitality\, cultural vibrancy\, and quality of life by iden
+ tifying opportunities and advising the City Council and Planning Commissio
+ n on matters related to tourism\, business development\, public property\,
+  arts and culture\, and community engagement. https://www.whitesalmonwa.go
+ v/calendar.aspx?EID=756
+DTEND;TZID=America/Los_Angeles:20270920T180000
+DTSTAMP;TZID=America/Los_Angeles:20261202T070512
+DTSTART;TZID=America/Los_Angeles:20270920T170000
+LAST-MODIFIED;TZID=America/Los_Angeles:20261202T070512
+LOCATION:White Salmon City Hall - 100 N. Main Avenue  White Salmon WA 98672
+SEQUENCE:0
+SUMMARY:Community Development Committee
+UID:756
+URL:/common/modules/iCalendar/iCalendar.aspx?feed=calendar&catID=23
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:The City of White Salmon invites the public to attend City Coun
+ cil meetings\, either in person or via Zoom teleconference. Meeting detail
+ s including virtual attendance information will be posted closer to the me
+ eting date\, in compliance with RCW 42.30.077 \n \n https://www.whitesalmo
+ nwa.gov/calendar.aspx?EID=808
+DTEND;TZID=America/Los_Angeles:20270915T200000
+DTSTAMP;TZID=America/Los_Angeles:20261202T071641
+DTSTART;TZID=America/Los_Angeles:20270915T180000
+LAST-MODIFIED;TZID=America/Los_Angeles:20261202T071641
+LOCATION:White Salmon Council Chambers - 119 NE Church Street  White Salmon
+  WA 98672
+SEQUENCE:0
+SUMMARY:City Council Regular Meeting
+UID:808
+URL:/common/modules/iCalendar/iCalendar.aspx?feed=calendar&catID=23
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:The Tree Board works to preserve and enhance White Salmon’s c
+ ommunity forest through planning for the protection\, planting\, maintenan
+ ce\, and responsible management of trees and shrubs in public spaces\, and
+  advises the City Council on tree-related policies and practices. https://
+ www.whitesalmonwa.gov/calendar.aspx?EID=743
+DTEND;TZID=America/Los_Angeles:20270913T170000
+DTSTAMP;TZID=America/Los_Angeles:20261202T070148
+DTSTART;TZID=America/Los_Angeles:20270913T160000
+LAST-MODIFIED;TZID=America/Los_Angeles:20261202T070148
+LOCATION:White Salmon City Hall - 100 N. Main Avenue  White Salmon WA 98672
+SEQUENCE:0
+SUMMARY:Tree Board
+UID:743
+URL:/common/modules/iCalendar/iCalendar.aspx?feed=calendar&catID=23
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:The Planning Commission guides White Salmon’s long-term growt
+ h and development by reviewing and recommending updates to the Comprehensi
+ ve Plan\, land use regulations\, and development policies that promote ord
+ erly growth\, protect community character\, and advance the community’s 
+ vision for the future.  https://www.whitesalmonwa.gov/calendar.aspx?EID=83
+ 3
+DTEND;TZID=America/Los_Angeles:20270908T193000
+DTSTAMP;TZID=America/Los_Angeles:20261202T072339
+DTSTART;TZID=America/Los_Angeles:20270908T173000
+LAST-MODIFIED;TZID=America/Los_Angeles:20261202T072339
+LOCATION:White Salmon Council Chambers - 119 NE Church Street  White Salmon
+  WA 98672
+SEQUENCE:0
+SUMMARY:Planning Commission Meeting
+UID:833
+URL:/common/modules/iCalendar/iCalendar.aspx?feed=calendar&catID=23
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION: https://www.whitesalmonwa.gov/calendar.aspx?EID=730
+DTEND;TZID=America/Los_Angeles:20270902T170000
+DTSTAMP;TZID=America/Los_Angeles:20261202T065853
+DTSTART;TZID=America/Los_Angeles:20270902T160000
+LAST-MODIFIED;TZID=America/Los_Angeles:20261202T065853
+LOCATION:White Salmon City Hall - 100 N. Main Avenue  White Salmon WA 98672
+SEQUENCE:0
+SUMMARY:Wildfire & Emergency Preparedness Committee
+UID:730
+URL:/common/modules/iCalendar/iCalendar.aspx?feed=calendar&catID=23
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:The City of White Salmon invites the public to attend City Coun
+ cil meetings\, either in person or via Zoom teleconference. Meeting detail
+ s including virtual attendance information will be posted closer to the me
+ eting date\, in compliance with RCW 42.30.077 https://www.whitesalmonwa.go
+ v/calendar.aspx?EID=820
+DTEND;TZID=America/Los_Angeles:20270901T200000
+DTSTAMP;TZID=America/Los_Angeles:20261202T071834
+DTSTART;TZID=America/Los_Angeles:20270901T180000
+LAST-MODIFIED;TZID=America/Los_Angeles:20261202T071834
+LOCATION:White Salmon Council Chambers - 119 NE Church Street  White Salmon
+  WA 98672
+SEQUENCE:0
+SUMMARY:City Council Regular Meeting
+UID:820
+URL:/common/modules/iCalendar/iCalendar.aspx?feed=calendar&catID=23
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:The Planning Commission guides White Salmon’s long-term growt
+ h and development by reviewing and recommending updates to the Comprehensi
+ ve Plan\, land use regulations\, and development policies that promote ord
+ erly growth\, protect community character\, and advance the community’s 
+ vision for the future. https://www.whitesalmonwa.gov/calendar.aspx?EID=844
+DTEND;TZID=America/Los_Angeles:20270825T193000
+DTSTAMP;TZID=America/Los_Angeles:20261202T072504
+DTSTART;TZID=America/Los_Angeles:20270825T173000
+LAST-MODIFIED;TZID=America/Los_Angeles:20261202T072504
+LOCATION:White Salmon Council Chambers - 119 NE Church Street  White Salmon
+  WA 98672
+SEQUENCE:0
+SUMMARY:Planning Commission Meeting
+UID:844
+URL:/common/modules/iCalendar/iCalendar.aspx?feed=calendar&catID=23
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:The City Operations Committee supports the effective delivery o
+ f essential municipal services and the long-term stewardship of public inf
+ rastructure by reviewing operational needs and advising the City Council o
+ n matters related to parks\, transportation\, water and wastewater utiliti
+ es\, public health and sanitation\, and public safety. https://www.whitesa
+ lmonwa.gov/calendar.aspx?EID=794
+DTEND;TZID=America/Los_Angeles:20270824T173000
+DTSTAMP;TZID=America/Los_Angeles:20261202T071042
+DTSTART;TZID=America/Los_Angeles:20270824T163000
+LAST-MODIFIED;TZID=America/Los_Angeles:20261202T071042
+LOCATION:White Salmon City Hall - 100 N. Main Avenue  White Salmon WA 98672
+SEQUENCE:0
+SUMMARY:City Operations Committee
+UID:794
+URL:/common/modules/iCalendar/iCalendar.aspx?feed=calendar&catID=23
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:The Personnel & Finance Committee supports the City’s fiscal 
+ health and responsible stewardship of public resources by reviewing propos
+ ed budgets\, advising the City Council on financial affairs and budget-rel
+ ated personnel matters\, and making recommendations to inform sound fiscal
+  decision-making. https://www.whitesalmonwa.gov/calendar.aspx?EID=781
+DTEND;TZID=America/Los_Angeles:20270823T170000
+DTSTAMP;TZID=America/Los_Angeles:20261202T070900
+DTSTART;TZID=America/Los_Angeles:20270823T160000
+LAST-MODIFIED;TZID=America/Los_Angeles:20261202T070900
+LOCATION:Virtual -   White Salmon WA 98672
+SEQUENCE:0
+SUMMARY:Personnel & Finance Committee
+UID:781
+URL:/common/modules/iCalendar/iCalendar.aspx?feed=calendar&catID=23
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:The City of White Salmon invites the public to attend City Coun
+ cil meetings\, either in person or via Zoom teleconference. Meeting detail
+ s including virtual attendance information will be posted closer to the me
+ eting date\, in compliance with RCW 42.30.077 \n \n https://www.whitesalmo
+ nwa.gov/calendar.aspx?EID=807
+DTEND;TZID=America/Los_Angeles:20270818T200000
+DTSTAMP;TZID=America/Los_Angeles:20261202T071641
+DTSTART;TZID=America/Los_Angeles:20270818T180000
+LAST-MODIFIED;TZID=America/Los_Angeles:20261202T071641
+LOCATION:White Salmon Council Chambers - 119 NE Church Street  White Salmon
+  WA 98672
+SEQUENCE:0
+SUMMARY:City Council Regular Meeting
+UID:807
+URL:/common/modules/iCalendar/iCalendar.aspx?feed=calendar&catID=23
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:The CityLAB Board harnesses community knowledge\, creativity\, 
+ and diverse perspectives to advise the City Council on policies and initia
+ tives that advance White Salmon’s long-term vision\, with particular emp
+ hasis on climate action\, environmental sustainability\, equity\, inclusiv
+ ity\, and fostering an age-friendly community. https://www.whitesalmonwa.g
+ ov/calendar.aspx?EID=768
+DTEND;TZID=America/Los_Angeles:20270816T190000
+DTSTAMP;TZID=America/Los_Angeles:20261202T070714
+DTSTART;TZID=America/Los_Angeles:20270816T180000
+LAST-MODIFIED;TZID=America/Los_Angeles:20261202T070714
+LOCATION:White Salmon City Hall - 100 N. Main Avenue  White Salmon WA 98672
+SEQUENCE:0
+SUMMARY:CityLAB Board
+UID:768
+URL:/common/modules/iCalendar/iCalendar.aspx?feed=calendar&catID=23
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:The Community Development Committee works to enhance White Salm
+ on’s economic vitality\, cultural vibrancy\, and quality of life by iden
+ tifying opportunities and advising the City Council and Planning Commissio
+ n on matters related to tourism\, business development\, public property\,
+  arts and culture\, and community engagement. https://www.whitesalmonwa.go
+ v/calendar.aspx?EID=755
+DTEND;TZID=America/Los_Angeles:20270816T180000
+DTSTAMP;TZID=America/Los_Angeles:20261202T070512
+DTSTART;TZID=America/Los_Angeles:20270816T170000
+LAST-MODIFIED;TZID=America/Los_Angeles:20261202T070512
+LOCATION:White Salmon City Hall - 100 N. Main Avenue  White Salmon WA 98672
+SEQUENCE:0
+SUMMARY:Community Development Committee
+UID:755
+URL:/common/modules/iCalendar/iCalendar.aspx?feed=calendar&catID=23
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:The Planning Commission guides White Salmon’s long-term growt
+ h and development by reviewing and recommending updates to the Comprehensi
+ ve Plan\, land use regulations\, and development policies that promote ord
+ erly growth\, protect community character\, and advance the community’s 
+ vision for the future.  https://www.whitesalmonwa.gov/calendar.aspx?EID=83
+ 2
+DTEND;TZID=America/Los_Angeles:20270811T193000
+DTSTAMP;TZID=America/Los_Angeles:20261202T072339
+DTSTART;TZID=America/Los_Angeles:20270811T173000
+LAST-MODIFIED;TZID=America/Los_Angeles:20261202T072339
+LOCATION:White Salmon Council Chambers - 119 NE Church Street  White Salmon
+  WA 98672
+SEQUENCE:0
+SUMMARY:Planning Commission Meeting
+UID:832
+URL:/common/modules/iCalendar/iCalendar.aspx?feed=calendar&catID=23
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:The Tree Board works to preserve and enhance White Salmon’s c
+ ommunity forest through planning for the protection\, planting\, maintenan
+ ce\, and responsible management of trees and shrubs in public spaces\, and
+  advises the City Council on tree-related policies and practices. https://
+ www.whitesalmonwa.gov/calendar.aspx?EID=742
+DTEND;TZID=America/Los_Angeles:20270809T170000
+DTSTAMP;TZID=America/Los_Angeles:20261202T070148
+DTSTART;TZID=America/Los_Angeles:20270809T160000
+LAST-MODIFIED;TZID=America/Los_Angeles:20261202T070148
+LOCATION:White Salmon City Hall - 100 N. Main Avenue  White Salmon WA 98672
+SEQUENCE:0
+SUMMARY:Tree Board
+UID:742
+URL:/common/modules/iCalendar/iCalendar.aspx?feed=calendar&catID=23
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION: https://www.whitesalmonwa.gov/calendar.aspx?EID=729
+DTEND;TZID=America/Los_Angeles:20270805T170000
+DTSTAMP;TZID=America/Los_Angeles:20261202T065853
+DTSTART;TZID=America/Los_Angeles:20270805T160000
+LAST-MODIFIED;TZID=America/Los_Angeles:20261202T065853
+LOCATION:White Salmon City Hall - 100 N. Main Avenue  White Salmon WA 98672
+SEQUENCE:0
+SUMMARY:Wildfire & Emergency Preparedness Committee
+UID:729
+URL:/common/modules/iCalendar/iCalendar.aspx?feed=calendar&catID=23
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:The City of White Salmon invites the public to attend City Coun
+ cil meetings\, either in person or via Zoom teleconference. Meeting detail
+ s including virtual attendance information will be posted closer to the me
+ eting date\, in compliance with RCW 42.30.077 https://www.whitesalmonwa.go
+ v/calendar.aspx?EID=819
+DTEND;TZID=America/Los_Angeles:20270804T200000
+DTSTAMP;TZID=America/Los_Angeles:20261202T071834
+DTSTART;TZID=America/Los_Angeles:20270804T180000
+LAST-MODIFIED;TZID=America/Los_Angeles:20261202T071834
+LOCATION:White Salmon Council Chambers - 119 NE Church Street  White Salmon
+  WA 98672
+SEQUENCE:0
+SUMMARY:City Council Regular Meeting
+UID:819
+URL:/common/modules/iCalendar/iCalendar.aspx?feed=calendar&catID=23
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:The Planning Commission guides White Salmon’s long-term growt
+ h and development by reviewing and recommending updates to the Comprehensi
+ ve Plan\, land use regulations\, and development policies that promote ord
+ erly growth\, protect community character\, and advance the community’s 
+ vision for the future. https://www.whitesalmonwa.gov/calendar.aspx?EID=843
+DTEND;TZID=America/Los_Angeles:20270728T193000
+DTSTAMP;TZID=America/Los_Angeles:20261202T072504
+DTSTART;TZID=America/Los_Angeles:20270728T173000
+LAST-MODIFIED;TZID=America/Los_Angeles:20261202T072504
+LOCATION:White Salmon Council Chambers - 119 NE Church Street  White Salmon
+  WA 98672
+SEQUENCE:0
+SUMMARY:Planning Commission Meeting
+UID:843
+URL:/common/modules/iCalendar/iCalendar.aspx?feed=calendar&catID=23
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:The City Operations Committee supports the effective delivery o
+ f essential municipal services and the long-term stewardship of public inf
+ rastructure by reviewing operational needs and advising the City Council o
+ n matters related to parks\, transportation\, water and wastewater utiliti
+ es\, public health and sanitation\, and public safety. https://www.whitesa
+ lmonwa.gov/calendar.aspx?EID=793
+DTEND;TZID=America/Los_Angeles:20270727T173000
+DTSTAMP;TZID=America/Los_Angeles:20261202T071042
+DTSTART;TZID=America/Los_Angeles:20270727T163000
+LAST-MODIFIED;TZID=America/Los_Angeles:20261202T071042
+LOCATION:White Salmon City Hall - 100 N. Main Avenue  White Salmon WA 98672
+SEQUENCE:0
+SUMMARY:City Operations Committee
+UID:793
+URL:/common/modules/iCalendar/iCalendar.aspx?feed=calendar&catID=23
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:The Personnel & Finance Committee supports the City’s fiscal 
+ health and responsible stewardship of public resources by reviewing propos
+ ed budgets\, advising the City Council on financial affairs and budget-rel
+ ated personnel matters\, and making recommendations to inform sound fiscal
+  decision-making. https://www.whitesalmonwa.gov/calendar.aspx?EID=780
+DTEND;TZID=America/Los_Angeles:20270726T170000
+DTSTAMP;TZID=America/Los_Angeles:20261202T070900
+DTSTART;TZID=America/Los_Angeles:20270726T160000
+LAST-MODIFIED;TZID=America/Los_Angeles:20261202T070900
+LOCATION:Virtual -   White Salmon WA 98672
+SEQUENCE:0
+SUMMARY:Personnel & Finance Committee
+UID:780
+URL:/common/modules/iCalendar/iCalendar.aspx?feed=calendar&catID=23
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:The City of White Salmon invites the public to attend City Coun
+ cil meetings\, either in person or via Zoom teleconference. Meeting detail
+ s including virtual attendance information will be posted closer to the me
+ eting date\, in compliance with RCW 42.30.077 \n \n https://www.whitesalmo
+ nwa.gov/calendar.aspx?EID=806
+DTEND;TZID=America/Los_Angeles:20270721T200000
+DTSTAMP;TZID=America/Los_Angeles:20261202T071641
+DTSTART;TZID=America/Los_Angeles:20270721T180000
+LAST-MODIFIED;TZID=America/Los_Angeles:20261202T071641
+LOCATION:White Salmon Council Chambers - 119 NE Church Street  White Salmon
+  WA 98672
+SEQUENCE:0
+SUMMARY:City Council Regular Meeting
+UID:806
+URL:/common/modules/iCalendar/iCalendar.aspx?feed=calendar&catID=23
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:The CityLAB Board harnesses community knowledge\, creativity\, 
+ and diverse perspectives to advise the City Council on policies and initia
+ tives that advance White Salmon’s long-term vision\, with particular emp
+ hasis on climate action\, environmental sustainability\, equity\, inclusiv
+ ity\, and fostering an age-friendly community. https://www.whitesalmonwa.g
+ ov/calendar.aspx?EID=767
+DTEND;TZID=America/Los_Angeles:20270719T190000
+DTSTAMP;TZID=America/Los_Angeles:20261202T070714
+DTSTART;TZID=America/Los_Angeles:20270719T180000
+LAST-MODIFIED;TZID=America/Los_Angeles:20261202T070714
+LOCATION:White Salmon City Hall - 100 N. Main Avenue  White Salmon WA 98672
+SEQUENCE:0
+SUMMARY:CityLAB Board
+UID:767
+URL:/common/modules/iCalendar/iCalendar.aspx?feed=calendar&catID=23
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:The Community Development Committee works to enhance White Salm
+ on’s economic vitality\, cultural vibrancy\, and quality of life by iden
+ tifying opportunities and advising the City Council and Planning Commissio
+ n on matters related to tourism\, business development\, public property\,
+  arts and culture\, and community engagement. https://www.whitesalmonwa.go
+ v/calendar.aspx?EID=754
+DTEND;TZID=America/Los_Angeles:20270719T180000
+DTSTAMP;TZID=America/Los_Angeles:20261202T070512
+DTSTART;TZID=America/Los_Angeles:20270719T170000
+LAST-MODIFIED;TZID=America/Los_Angeles:20261202T070512
+LOCATION:White Salmon City Hall - 100 N. Main Avenue  White Salmon WA 98672
+SEQUENCE:0
+SUMMARY:Community Development Committee
+UID:754
+URL:/common/modules/iCalendar/iCalendar.aspx?feed=calendar&catID=23
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:The Planning Commission guides White Salmon’s long-term growt
+ h and development by reviewing and recommending updates to the Comprehensi
+ ve Plan\, land use regulations\, and development policies that promote ord
+ erly growth\, protect community character\, and advance the community’s 
+ vision for the future.  https://www.whitesalmonwa.gov/calendar.aspx?EID=83
+ 1
+DTEND;TZID=America/Los_Angeles:20270714T193000
+DTSTAMP;TZID=America/Los_Angeles:20261202T072339
+DTSTART;TZID=America/Los_Angeles:20270714T173000
+LAST-MODIFIED;TZID=America/Los_Angeles:20261202T072339
+LOCATION:White Salmon Council Chambers - 119 NE Church Street  White Salmon
+  WA 98672
+SEQUENCE:0
+SUMMARY:Planning Commission Meeting
+UID:831
+URL:/common/modules/iCalendar/iCalendar.aspx?feed=calendar&catID=23
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:The Tree Board works to preserve and enhance White Salmon’s c
+ ommunity forest through planning for the protection\, planting\, maintenan
+ ce\, and responsible management of trees and shrubs in public spaces\, and
+  advises the City Council on tree-related policies and practices. https://
+ www.whitesalmonwa.gov/calendar.aspx?EID=741
+DTEND;TZID=America/Los_Angeles:20270712T170000
+DTSTAMP;TZID=America/Los_Angeles:20261202T070148
+DTSTART;TZID=America/Los_Angeles:20270712T160000
+LAST-MODIFIED;TZID=America/Los_Angeles:20261202T070148
+LOCATION:White Salmon City Hall - 100 N. Main Avenue  White Salmon WA 98672
+SEQUENCE:0
+SUMMARY:Tree Board
+UID:741
+URL:/common/modules/iCalendar/iCalendar.aspx?feed=calendar&catID=23
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:The City of White Salmon invites the public to attend City Coun
+ cil meetings\, either in person or via Zoom teleconference. Meeting detail
+ s including virtual attendance information will be posted closer to the me
+ eting date\, in compliance with RCW 42.30.077 https://www.whitesalmonwa.go
+ v/calendar.aspx?EID=818
+DTEND;TZID=America/Los_Angeles:20270707T200000
+DTSTAMP;TZID=America/Los_Angeles:20261202T071834
+DTSTART;TZID=America/Los_Angeles:20270707T180000
+LAST-MODIFIED;TZID=America/Los_Angeles:20261202T071834
+LOCATION:White Salmon Council Chambers - 119 NE Church Street  White Salmon
+  WA 98672
+SEQUENCE:0
+SUMMARY:City Council Regular Meeting
+UID:818
+URL:/common/modules/iCalendar/iCalendar.aspx?feed=calendar&catID=23
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION: https://www.whitesalmonwa.gov/calendar.aspx?EID=728
+DTEND;TZID=America/Los_Angeles:20270701T170000
+DTSTAMP;TZID=America/Los_Angeles:20261202T065853
+DTSTART;TZID=America/Los_Angeles:20270701T160000
+LAST-MODIFIED;TZID=America/Los_Angeles:20261202T065853
+LOCATION:White Salmon City Hall - 100 N. Main Avenue  White Salmon WA 98672
+SEQUENCE:0
+SUMMARY:Wildfire & Emergency Preparedness Committee
+UID:728
+URL:/common/modules/iCalendar/iCalendar.aspx?feed=calendar&catID=23
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:The Personnel & Finance Committee supports the City’s fiscal 
+ health and responsible stewardship of public resources by reviewing propos
+ ed budgets\, advising the City Council on financial affairs and budget-rel
+ ated personnel matters\, and making recommendations to inform sound fiscal
+  decision-making. https://www.whitesalmonwa.gov/calendar.aspx?EID=779
+DTEND;TZID=America/Los_Angeles:20270628T170000
+DTSTAMP;TZID=America/Los_Angeles:20261202T070900
+DTSTART;TZID=America/Los_Angeles:20270628T160000
+LAST-MODIFIED;TZID=America/Los_Angeles:20261202T070900
+LOCATION:Virtual -   White Salmon WA 98672
+SEQUENCE:0
+SUMMARY:Personnel & Finance Committee
+UID:779
+URL:/common/modules/iCalendar/iCalendar.aspx?feed=calendar&catID=23
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:The Planning Commission guides White Salmon’s long-term growt
+ h and development by reviewing and recommending updates to the Comprehensi
+ ve Plan\, land use regulations\, and development policies that promote ord
+ erly growth\, protect community character\, and advance the community’s 
+ vision for the future. https://www.whitesalmonwa.gov/calendar.aspx?EID=842
+DTEND;TZID=America/Los_Angeles:20270623T193000
+DTSTAMP;TZID=America/Los_Angeles:20261202T072504
+DTSTART;TZID=America/Los_Angeles:20270623T173000
+LAST-MODIFIED;TZID=America/Los_Angeles:20261202T072504
+LOCATION:White Salmon Council Chambers - 119 NE Church Street  White Salmon
+  WA 98672
+SEQUENCE:0
+SUMMARY:Planning Commission Meeting
+UID:842
+URL:/common/modules/iCalendar/iCalendar.aspx?feed=calendar&catID=23
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:The City Operations Committee supports the effective delivery o
+ f essential municipal services and the long-term stewardship of public inf
+ rastructure by reviewing operational needs and advising the City Council o
+ n matters related to parks\, transportation\, water and wastewater utiliti
+ es\, public health and sanitation\, and public safety. https://www.whitesa
+ lmonwa.gov/calendar.aspx?EID=792
+DTEND;TZID=America/Los_Angeles:20270622T173000
+DTSTAMP;TZID=America/Los_Angeles:20261202T071042
+DTSTART;TZID=America/Los_Angeles:20270622T163000
+LAST-MODIFIED;TZID=America/Los_Angeles:20261202T071042
+LOCATION:White Salmon City Hall - 100 N. Main Avenue  White Salmon WA 98672
+SEQUENCE:0
+SUMMARY:City Operations Committee
+UID:792
+URL:/common/modules/iCalendar/iCalendar.aspx?feed=calendar&catID=23
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:The CityLAB Board harnesses community knowledge\, creativity\, 
+ and diverse perspectives to advise the City Council on policies and initia
+ tives that advance White Salmon’s long-term vision\, with particular emp
+ hasis on climate action\, environmental sustainability\, equity\, inclusiv
+ ity\, and fostering an age-friendly community. https://www.whitesalmonwa.g
+ ov/calendar.aspx?EID=766
+DTEND;TZID=America/Los_Angeles:20270621T190000
+DTSTAMP;TZID=America/Los_Angeles:20261202T070714
+DTSTART;TZID=America/Los_Angeles:20270621T180000
+LAST-MODIFIED;TZID=America/Los_Angeles:20261202T070714
+LOCATION:White Salmon City Hall - 100 N. Main Avenue  White Salmon WA 98672
+SEQUENCE:0
+SUMMARY:CityLAB Board
+UID:766
+URL:/common/modules/iCalendar/iCalendar.aspx?feed=calendar&catID=23
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:The Community Development Committee works to enhance White Salm
+ on’s economic vitality\, cultural vibrancy\, and quality of life by iden
+ tifying opportunities and advising the City Council and Planning Commissio
+ n on matters related to tourism\, business development\, public property\,
+  arts and culture\, and community engagement. https://www.whitesalmonwa.go
+ v/calendar.aspx?EID=753
+DTEND;TZID=America/Los_Angeles:20270621T180000
+DTSTAMP;TZID=America/Los_Angeles:20261202T070512
+DTSTART;TZID=America/Los_Angeles:20270621T170000
+LAST-MODIFIED;TZID=America/Los_Angeles:20261202T070512
+LOCATION:White Salmon City Hall - 100 N. Main Avenue  White Salmon WA 98672
+SEQUENCE:0
+SUMMARY:Community Development Committee
+UID:753
+URL:/common/modules/iCalendar/iCalendar.aspx?feed=calendar&catID=23
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:The City of White Salmon invites the public to attend City Coun
+ cil meetings\, either in person or via Zoom teleconference. Meeting detail
+ s including virtual attendance information will be posted closer to the me
+ eting date\, in compliance with RCW 42.30.077 \n \n https://www.whitesalmo
+ nwa.gov/calendar.aspx?EID=805
+DTEND;TZID=America/Los_Angeles:20270616T200000
+DTSTAMP;TZID=America/Los_Angeles:20261202T071641
+DTSTART;TZID=America/Los_Angeles:20270616T180000
+LAST-MODIFIED;TZID=America/Los_Angeles:20261202T071641
+LOCATION:White Salmon Council Chambers - 119 NE Church Street  White Salmon
+  WA 98672
+SEQUENCE:0
+SUMMARY:City Council Regular Meeting
+UID:805
+URL:/common/modules/iCalendar/iCalendar.aspx?feed=calendar&catID=23
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:The Tree Board works to preserve and enhance White Salmon’s c
+ ommunity forest through planning for the protection\, planting\, maintenan
+ ce\, and responsible management of trees and shrubs in public spaces\, and
+  advises the City Council on tree-related policies and practices. https://
+ www.whitesalmonwa.gov/calendar.aspx?EID=740
+DTEND;TZID=America/Los_Angeles:20270614T170000
+DTSTAMP;TZID=America/Los_Angeles:20261202T070148
+DTSTART;TZID=America/Los_Angeles:20270614T160000
+LAST-MODIFIED;TZID=America/Los_Angeles:20261202T070148
+LOCATION:White Salmon City Hall - 100 N. Main Avenue  White Salmon WA 98672
+SEQUENCE:0
+SUMMARY:Tree Board
+UID:740
+URL:/common/modules/iCalendar/iCalendar.aspx?feed=calendar&catID=23
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:The Planning Commission guides White Salmon’s long-term growt
+ h and development by reviewing and recommending updates to the Comprehensi
+ ve Plan\, land use regulations\, and development policies that promote ord
+ erly growth\, protect community character\, and advance the community’s 
+ vision for the future.  https://www.whitesalmonwa.gov/calendar.aspx?EID=83
+ 0
+DTEND;TZID=America/Los_Angeles:20270609T193000
+DTSTAMP;TZID=America/Los_Angeles:20261202T072339
+DTSTART;TZID=America/Los_Angeles:20270609T173000
+LAST-MODIFIED;TZID=America/Los_Angeles:20261202T072339
+LOCATION:White Salmon Council Chambers - 119 NE Church Street  White Salmon
+  WA 98672
+SEQUENCE:0
+SUMMARY:Planning Commission Meeting
+UID:830
+URL:/common/modules/iCalendar/iCalendar.aspx?feed=calendar&catID=23
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION: https://www.whitesalmonwa.gov/calendar.aspx?EID=727
+DTEND;TZID=America/Los_Angeles:20270603T170000
+DTSTAMP;TZID=America/Los_Angeles:20261202T065853
+DTSTART;TZID=America/Los_Angeles:20270603T160000
+LAST-MODIFIED;TZID=America/Los_Angeles:20261202T065853
+LOCATION:White Salmon City Hall - 100 N. Main Avenue  White Salmon WA 98672
+SEQUENCE:0
+SUMMARY:Wildfire & Emergency Preparedness Committee
+UID:727
+URL:/common/modules/iCalendar/iCalendar.aspx?feed=calendar&catID=23
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:The City of White Salmon invites the public to attend City Coun
+ cil meetings\, either in person or via Zoom teleconference. Meeting detail
+ s including virtual attendance information will be posted closer to the me
+ eting date\, in compliance with RCW 42.30.077 https://www.whitesalmonwa.go
+ v/calendar.aspx?EID=817
+DTEND;TZID=America/Los_Angeles:20270602T200000
+DTSTAMP;TZID=America/Los_Angeles:20261202T071834
+DTSTART;TZID=America/Los_Angeles:20270602T180000
+LAST-MODIFIED;TZID=America/Los_Angeles:20261202T071834
+LOCATION:White Salmon Council Chambers - 119 NE Church Street  White Salmon
+  WA 98672
+SEQUENCE:0
+SUMMARY:City Council Regular Meeting
+UID:817
+URL:/common/modules/iCalendar/iCalendar.aspx?feed=calendar&catID=23
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:The Planning Commission guides White Salmon’s long-term growt
+ h and development by reviewing and recommending updates to the Comprehensi
+ ve Plan\, land use regulations\, and development policies that promote ord
+ erly growth\, protect community character\, and advance the community’s 
+ vision for the future. https://www.whitesalmonwa.gov/calendar.aspx?EID=841
+DTEND;TZID=America/Los_Angeles:20270526T193000
+DTSTAMP;TZID=America/Los_Angeles:20261202T072504
+DTSTART;TZID=America/Los_Angeles:20270526T173000
+LAST-MODIFIED;TZID=America/Los_Angeles:20261202T072504
+LOCATION:White Salmon Council Chambers - 119 NE Church Street  White Salmon
+  WA 98672
+SEQUENCE:0
+SUMMARY:Planning Commission Meeting
+UID:841
+URL:/common/modules/iCalendar/iCalendar.aspx?feed=calendar&catID=23
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:The City Operations Committee supports the effective delivery o
+ f essential municipal services and the long-term stewardship of public inf
+ rastructure by reviewing operational needs and advising the City Council o
+ n matters related to parks\, transportation\, water and wastewater utiliti
+ es\, public health and sanitation\, and public safety. https://www.whitesa
+ lmonwa.gov/calendar.aspx?EID=791
+DTEND;TZID=America/Los_Angeles:20270525T173000
+DTSTAMP;TZID=America/Los_Angeles:20261202T071042
+DTSTART;TZID=America/Los_Angeles:20270525T163000
+LAST-MODIFIED;TZID=America/Los_Angeles:20261202T071042
+LOCATION:White Salmon City Hall - 100 N. Main Avenue  White Salmon WA 98672
+SEQUENCE:0
+SUMMARY:City Operations Committee
+UID:791
+URL:/common/modules/iCalendar/iCalendar.aspx?feed=calendar&catID=23
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:The Personnel & Finance Committee supports the City’s fiscal 
+ health and responsible stewardship of public resources by reviewing propos
+ ed budgets\, advising the City Council on financial affairs and budget-rel
+ ated personnel matters\, and making recommendations to inform sound fiscal
+  decision-making. https://www.whitesalmonwa.gov/calendar.aspx?EID=778
+DTEND;TZID=America/Los_Angeles:20270524T170000
+DTSTAMP;TZID=America/Los_Angeles:20261202T070900
+DTSTART;TZID=America/Los_Angeles:20270524T160000
+LAST-MODIFIED;TZID=America/Los_Angeles:20261202T070900
+LOCATION:Virtual -   White Salmon WA 98672
+SEQUENCE:0
+SUMMARY:Personnel & Finance Committee
+UID:778
+URL:/common/modules/iCalendar/iCalendar.aspx?feed=calendar&catID=23
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:The City of White Salmon invites the public to attend City Coun
+ cil meetings\, either in person or via Zoom teleconference. Meeting detail
+ s including virtual attendance information will be posted closer to the me
+ eting date\, in compliance with RCW 42.30.077 \n \n https://www.whitesalmo
+ nwa.gov/calendar.aspx?EID=804
+DTEND;TZID=America/Los_Angeles:20270519T200000
+DTSTAMP;TZID=America/Los_Angeles:20261202T071641
+DTSTART;TZID=America/Los_Angeles:20270519T180000
+LAST-MODIFIED;TZID=America/Los_Angeles:20261202T071641
+LOCATION:White Salmon Council Chambers - 119 NE Church Street  White Salmon
+  WA 98672
+SEQUENCE:0
+SUMMARY:City Council Regular Meeting
+UID:804
+URL:/common/modules/iCalendar/iCalendar.aspx?feed=calendar&catID=23
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:The CityLAB Board harnesses community knowledge\, creativity\, 
+ and diverse perspectives to advise the City Council on policies and initia
+ tives that advance White Salmon’s long-term vision\, with particular emp
+ hasis on climate action\, environmental sustainability\, equity\, inclusiv
+ ity\, and fostering an age-friendly community. https://www.whitesalmonwa.g
+ ov/calendar.aspx?EID=765
+DTEND;TZID=America/Los_Angeles:20270517T190000
+DTSTAMP;TZID=America/Los_Angeles:20261202T070714
+DTSTART;TZID=America/Los_Angeles:20270517T180000
+LAST-MODIFIED;TZID=America/Los_Angeles:20261202T070714
+LOCATION:White Salmon City Hall - 100 N. Main Avenue  White Salmon WA 98672
+SEQUENCE:0
+SUMMARY:CityLAB Board
+UID:765
+URL:/common/modules/iCalendar/iCalendar.aspx?feed=calendar&catID=23
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:The Community Development Committee works to enhance White Salm
+ on’s economic vitality\, cultural vibrancy\, and quality of life by iden
+ tifying opportunities and advising the City Council and Planning Commissio
+ n on matters related to tourism\, business development\, public property\,
+  arts and culture\, and community engagement. https://www.whitesalmonwa.go
+ v/calendar.aspx?EID=752
+DTEND;TZID=America/Los_Angeles:20270517T180000
+DTSTAMP;TZID=America/Los_Angeles:20261202T070512
+DTSTART;TZID=America/Los_Angeles:20270517T170000
+LAST-MODIFIED;TZID=America/Los_Angeles:20261202T070512
+LOCATION:White Salmon City Hall - 100 N. Main Avenue  White Salmon WA 98672
+SEQUENCE:0
+SUMMARY:Community Development Committee
+UID:752
+URL:/common/modules/iCalendar/iCalendar.aspx?feed=calendar&catID=23
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:The Planning Commission guides White Salmon’s long-term growt
+ h and development by reviewing and recommending updates to the Comprehensi
+ ve Plan\, land use regulations\, and development policies that promote ord
+ erly growth\, protect community character\, and advance the community’s 
+ vision for the future.  https://www.whitesalmonwa.gov/calendar.aspx?EID=82
+ 9
+DTEND;TZID=America/Los_Angeles:20270512T193000
+DTSTAMP;TZID=America/Los_Angeles:20261202T072339
+DTSTART;TZID=America/Los_Angeles:20270512T173000
+LAST-MODIFIED;TZID=America/Los_Angeles:20261202T072339
+LOCATION:White Salmon Council Chambers - 119 NE Church Street  White Salmon
+  WA 98672
+SEQUENCE:0
+SUMMARY:Planning Commission Meeting
+UID:829
+URL:/common/modules/iCalendar/iCalendar.aspx?feed=calendar&catID=23
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:The Tree Board works to preserve and enhance White Salmon’s c
+ ommunity forest through planning for the protection\, planting\, maintenan
+ ce\, and responsible management of trees and shrubs in public spaces\, and
+  advises the City Council on tree-related policies and practices. https://
+ www.whitesalmonwa.gov/calendar.aspx?EID=739
+DTEND;TZID=America/Los_Angeles:20270510T170000
+DTSTAMP;TZID=America/Los_Angeles:20261202T070148
+DTSTART;TZID=America/Los_Angeles:20270510T160000
+LAST-MODIFIED;TZID=America/Los_Angeles:20261202T070148
+LOCATION:White Salmon City Hall - 100 N. Main Avenue  White Salmon WA 98672
+SEQUENCE:0
+SUMMARY:Tree Board
+UID:739
+URL:/common/modules/iCalendar/iCalendar.aspx?feed=calendar&catID=23
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION: https://www.whitesalmonwa.gov/calendar.aspx?EID=726
+DTEND;TZID=America/Los_Angeles:20270506T170000
+DTSTAMP;TZID=America/Los_Angeles:20261202T065853
+DTSTART;TZID=America/Los_Angeles:20270506T160000
+LAST-MODIFIED;TZID=America/Los_Angeles:20261202T065853
+LOCATION:White Salmon City Hall - 100 N. Main Avenue  White Salmon WA 98672
+SEQUENCE:0
+SUMMARY:Wildfire & Emergency Preparedness Committee
+UID:726
+URL:/common/modules/iCalendar/iCalendar.aspx?feed=calendar&catID=23
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:The City of White Salmon invites the public to attend City Coun
+ cil meetings\, either in person or via Zoom teleconference. Meeting detail
+ s including virtual attendance information will be posted closer to the me
+ eting date\, in compliance with RCW 42.30.077 https://www.whitesalmonwa.go
+ v/calendar.aspx?EID=816
+DTEND;TZID=America/Los_Angeles:20270505T200000
+DTSTAMP;TZID=America/Los_Angeles:20261202T071834
+DTSTART;TZID=America/Los_Angeles:20270505T180000
+LAST-MODIFIED;TZID=America/Los_Angeles:20261202T071834
+LOCATION:White Salmon Council Chambers - 119 NE Church Street  White Salmon
+  WA 98672
+SEQUENCE:0
+SUMMARY:City Council Regular Meeting
+UID:816
+URL:/common/modules/iCalendar/iCalendar.aspx?feed=calendar&catID=23
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:The Planning Commission guides White Salmon’s long-term growt
+ h and development by reviewing and recommending updates to the Comprehensi
+ ve Plan\, land use regulations\, and development policies that promote ord
+ erly growth\, protect community character\, and advance the community’s 
+ vision for the future. https://www.whitesalmonwa.gov/calendar.aspx?EID=840
+DTEND;TZID=America/Los_Angeles:20270428T193000
+DTSTAMP;TZID=America/Los_Angeles:20261202T072504
+DTSTART;TZID=America/Los_Angeles:20270428T173000
+LAST-MODIFIED;TZID=America/Los_Angeles:20261202T072504
+LOCATION:White Salmon Council Chambers - 119 NE Church Street  White Salmon
+  WA 98672
+SEQUENCE:0
+SUMMARY:Planning Commission Meeting
+UID:840
+URL:/common/modules/iCalendar/iCalendar.aspx?feed=calendar&catID=23
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:The City Operations Committee supports the effective delivery o
+ f essential municipal services and the long-term stewardship of public inf
+ rastructure by reviewing operational needs and advising the City Council o
+ n matters related to parks\, transportation\, water and wastewater utiliti
+ es\, public health and sanitation\, and public safety. https://www.whitesa
+ lmonwa.gov/calendar.aspx?EID=790
+DTEND;TZID=America/Los_Angeles:20270427T173000
+DTSTAMP;TZID=America/Los_Angeles:20261202T071042
+DTSTART;TZID=America/Los_Angeles:20270427T163000
+LAST-MODIFIED;TZID=America/Los_Angeles:20261202T071042
+LOCATION:White Salmon City Hall - 100 N. Main Avenue  White Salmon WA 98672
+SEQUENCE:0
+SUMMARY:City Operations Committee
+UID:790
+URL:/common/modules/iCalendar/iCalendar.aspx?feed=calendar&catID=23
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:The Personnel & Finance Committee supports the City’s fiscal 
+ health and responsible stewardship of public resources by reviewing propos
+ ed budgets\, advising the City Council on financial affairs and budget-rel
+ ated personnel matters\, and making recommendations to inform sound fiscal
+  decision-making. https://www.whitesalmonwa.gov/calendar.aspx?EID=777
+DTEND;TZID=America/Los_Angeles:20270426T170000
+DTSTAMP;TZID=America/Los_Angeles:20261202T070900
+DTSTART;TZID=America/Los_Angeles:20270426T160000
+LAST-MODIFIED;TZID=America/Los_Angeles:20261202T070900
+LOCATION:Virtual -   White Salmon WA 98672
+SEQUENCE:0
+SUMMARY:Personnel & Finance Committee
+UID:777
+URL:/common/modules/iCalendar/iCalendar.aspx?feed=calendar&catID=23
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:The City of White Salmon invites the public to attend City Coun
+ cil meetings\, either in person or via Zoom teleconference. Meeting detail
+ s including virtual attendance information will be posted closer to the me
+ eting date\, in compliance with RCW 42.30.077 \n \n https://www.whitesalmo
+ nwa.gov/calendar.aspx?EID=803
+DTEND;TZID=America/Los_Angeles:20270421T200000
+DTSTAMP;TZID=America/Los_Angeles:20261202T071641
+DTSTART;TZID=America/Los_Angeles:20270421T180000
+LAST-MODIFIED;TZID=America/Los_Angeles:20261202T071641
+LOCATION:White Salmon Council Chambers - 119 NE Church Street  White Salmon
+  WA 98672
+SEQUENCE:0
+SUMMARY:City Council Regular Meeting
+UID:803
+URL:/common/modules/iCalendar/iCalendar.aspx?feed=calendar&catID=23
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:The CityLAB Board harnesses community knowledge\, creativity\, 
+ and diverse perspectives to advise the City Council on policies and initia
+ tives that advance White Salmon’s long-term vision\, with particular emp
+ hasis on climate action\, environmental sustainability\, equity\, inclusiv
+ ity\, and fostering an age-friendly community. https://www.whitesalmonwa.g
+ ov/calendar.aspx?EID=764
+DTEND;TZID=America/Los_Angeles:20270419T190000
+DTSTAMP;TZID=America/Los_Angeles:20261202T070714
+DTSTART;TZID=America/Los_Angeles:20270419T180000
+LAST-MODIFIED;TZID=America/Los_Angeles:20261202T070714
+LOCATION:White Salmon City Hall - 100 N. Main Avenue  White Salmon WA 98672
+SEQUENCE:0
+SUMMARY:CityLAB Board
+UID:764
+URL:/common/modules/iCalendar/iCalendar.aspx?feed=calendar&catID=23
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:The Community Development Committee works to enhance White Salm
+ on’s economic vitality\, cultural vibrancy\, and quality of life by iden
+ tifying opportunities and advising the City Council and Planning Commissio
+ n on matters related to tourism\, business development\, public property\,
+  arts and culture\, and community engagement. https://www.whitesalmonwa.go
+ v/calendar.aspx?EID=751
+DTEND;TZID=America/Los_Angeles:20270419T180000
+DTSTAMP;TZID=America/Los_Angeles:20261202T070512
+DTSTART;TZID=America/Los_Angeles:20270419T170000
+LAST-MODIFIED;TZID=America/Los_Angeles:20261202T070512
+LOCATION:White Salmon City Hall - 100 N. Main Avenue  White Salmon WA 98672
+SEQUENCE:0
+SUMMARY:Community Development Committee
+UID:751
+URL:/common/modules/iCalendar/iCalendar.aspx?feed=calendar&catID=23
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:The Planning Commission guides White Salmon’s long-term growt
+ h and development by reviewing and recommending updates to the Comprehensi
+ ve Plan\, land use regulations\, and development policies that promote ord
+ erly growth\, protect community character\, and advance the community’s 
+ vision for the future.  https://www.whitesalmonwa.gov/calendar.aspx?EID=82
+ 8
+DTEND;TZID=America/Los_Angeles:20270414T193000
+DTSTAMP;TZID=America/Los_Angeles:20261202T072339
+DTSTART;TZID=America/Los_Angeles:20270414T173000
+LAST-MODIFIED;TZID=America/Los_Angeles:20261202T072339
+LOCATION:White Salmon Council Chambers - 119 NE Church Street  White Salmon
+  WA 98672
+SEQUENCE:0
+SUMMARY:Planning Commission Meeting
+UID:828
+URL:/common/modules/iCalendar/iCalendar.aspx?feed=calendar&catID=23
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:The Tree Board works to preserve and enhance White Salmon’s c
+ ommunity forest through planning for the protection\, planting\, maintenan
+ ce\, and responsible management of trees and shrubs in public spaces\, and
+  advises the City Council on tree-related policies and practices. https://
+ www.whitesalmonwa.gov/calendar.aspx?EID=738
+DTEND;TZID=America/Los_Angeles:20270412T170000
+DTSTAMP;TZID=America/Los_Angeles:20261202T070148
+DTSTART;TZID=America/Los_Angeles:20270412T160000
+LAST-MODIFIED;TZID=America/Los_Angeles:20261202T070148
+LOCATION:White Salmon City Hall - 100 N. Main Avenue  White Salmon WA 98672
+SEQUENCE:0
+SUMMARY:Tree Board
+UID:738
+URL:/common/modules/iCalendar/iCalendar.aspx?feed=calendar&catID=23
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:The City of White Salmon invites the public to attend City Coun
+ cil meetings\, either in person or via Zoom teleconference. Meeting detail
+ s including virtual attendance information will be posted closer to the me
+ eting date\, in compliance with RCW 42.30.077 https://www.whitesalmonwa.go
+ v/calendar.aspx?EID=815
+DTEND;TZID=America/Los_Angeles:20270407T200000
+DTSTAMP;TZID=America/Los_Angeles:20261202T071834
+DTSTART;TZID=America/Los_Angeles:20270407T180000
+LAST-MODIFIED;TZID=America/Los_Angeles:20261202T071834
+LOCATION:White Salmon Council Chambers - 119 NE Church Street  White Salmon
+  WA 98672
+SEQUENCE:0
+SUMMARY:City Council Regular Meeting
+UID:815
+URL:/common/modules/iCalendar/iCalendar.aspx?feed=calendar&catID=23
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION: https://www.whitesalmonwa.gov/calendar.aspx?EID=725
+DTEND;TZID=America/Los_Angeles:20270401T170000
+DTSTAMP;TZID=America/Los_Angeles:20261202T065853
+DTSTART;TZID=America/Los_Angeles:20270401T160000
+LAST-MODIFIED;TZID=America/Los_Angeles:20261202T065853
+LOCATION:White Salmon City Hall - 100 N. Main Avenue  White Salmon WA 98672
+SEQUENCE:0
+SUMMARY:Wildfire & Emergency Preparedness Committee
+UID:725
+URL:/common/modules/iCalendar/iCalendar.aspx?feed=calendar&catID=23
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:The Planning Commission guides White Salmon’s long-term growt
+ h and development by reviewing and recommending updates to the Comprehensi
+ ve Plan\, land use regulations\, and development policies that promote ord
+ erly growth\, protect community character\, and advance the community’s 
+ vision for the future. https://www.whitesalmonwa.gov/calendar.aspx?EID=839
+DTEND;TZID=America/Los_Angeles:20270324T193000
+DTSTAMP;TZID=America/Los_Angeles:20261202T072504
+DTSTART;TZID=America/Los_Angeles:20270324T173000
+LAST-MODIFIED;TZID=America/Los_Angeles:20261202T072504
+LOCATION:White Salmon Council Chambers - 119 NE Church Street  White Salmon
+  WA 98672
+SEQUENCE:0
+SUMMARY:Planning Commission Meeting
+UID:839
+URL:/common/modules/iCalendar/iCalendar.aspx?feed=calendar&catID=23
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:The City Operations Committee supports the effective delivery o
+ f essential municipal services and the long-term stewardship of public inf
+ rastructure by reviewing operational needs and advising the City Council o
+ n matters related to parks\, transportation\, water and wastewater utiliti
+ es\, public health and sanitation\, and public safety. https://www.whitesa
+ lmonwa.gov/calendar.aspx?EID=789
+DTEND;TZID=America/Los_Angeles:20270323T173000
+DTSTAMP;TZID=America/Los_Angeles:20261202T071042
+DTSTART;TZID=America/Los_Angeles:20270323T163000
+LAST-MODIFIED;TZID=America/Los_Angeles:20261202T071042
+LOCATION:White Salmon City Hall - 100 N. Main Avenue  White Salmon WA 98672
+SEQUENCE:0
+SUMMARY:City Operations Committee
+UID:789
+URL:/common/modules/iCalendar/iCalendar.aspx?feed=calendar&catID=23
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:The Personnel & Finance Committee supports the City’s fiscal 
+ health and responsible stewardship of public resources by reviewing propos
+ ed budgets\, advising the City Council on financial affairs and budget-rel
+ ated personnel matters\, and making recommendations to inform sound fiscal
+  decision-making. https://www.whitesalmonwa.gov/calendar.aspx?EID=776
+DTEND;TZID=America/Los_Angeles:20270322T170000
+DTSTAMP;TZID=America/Los_Angeles:20261202T070900
+DTSTART;TZID=America/Los_Angeles:20270322T160000
+LAST-MODIFIED;TZID=America/Los_Angeles:20261202T070900
+LOCATION:Virtual -   White Salmon WA 98672
+SEQUENCE:0
+SUMMARY:Personnel & Finance Committee
+UID:776
+URL:/common/modules/iCalendar/iCalendar.aspx?feed=calendar&catID=23
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:The City of White Salmon invites the public to attend City Coun
+ cil meetings\, either in person or via Zoom teleconference. Meeting detail
+ s including virtual attendance information will be posted closer to the me
+ eting date\, in compliance with RCW 42.30.077 \n \n https://www.whitesalmo
+ nwa.gov/calendar.aspx?EID=802
+DTEND;TZID=America/Los_Angeles:20270317T200000
+DTSTAMP;TZID=America/Los_Angeles:20261202T071641
+DTSTART;TZID=America/Los_Angeles:20270317T180000
+LAST-MODIFIED;TZID=America/Los_Angeles:20261202T071641
+LOCATION:White Salmon Council Chambers - 119 NE Church Street  White Salmon
+  WA 98672
+SEQUENCE:0
+SUMMARY:City Council Regular Meeting
+UID:802
+URL:/common/modules/iCalendar/iCalendar.aspx?feed=calendar&catID=23
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:The CityLAB Board harnesses community knowledge\, creativity\, 
+ and diverse perspectives to advise the City Council on policies and initia
+ tives that advance White Salmon’s long-term vision\, with particular emp
+ hasis on climate action\, environmental sustainability\, equity\, inclusiv
+ ity\, and fostering an age-friendly community. https://www.whitesalmonwa.g
+ ov/calendar.aspx?EID=763
+DTEND;TZID=America/Los_Angeles:20270315T190000
+DTSTAMP;TZID=America/Los_Angeles:20261202T070714
+DTSTART;TZID=America/Los_Angeles:20270315T180000
+LAST-MODIFIED;TZID=America/Los_Angeles:20261202T070714
+LOCATION:White Salmon City Hall - 100 N. Main Avenue  White Salmon WA 98672
+SEQUENCE:0
+SUMMARY:CityLAB Board
+UID:763
+URL:/common/modules/iCalendar/iCalendar.aspx?feed=calendar&catID=23
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:The Community Development Committee works to enhance White Salm
+ on’s economic vitality\, cultural vibrancy\, and quality of life by iden
+ tifying opportunities and advising the City Council and Planning Commissio
+ n on matters related to tourism\, business development\, public property\,
+  arts and culture\, and community engagement. https://www.whitesalmonwa.go
+ v/calendar.aspx?EID=750
+DTEND;TZID=America/Los_Angeles:20270315T180000
+DTSTAMP;TZID=America/Los_Angeles:20261202T070512
+DTSTART;TZID=America/Los_Angeles:20270315T170000
+LAST-MODIFIED;TZID=America/Los_Angeles:20261202T070512
+LOCATION:White Salmon City Hall - 100 N. Main Avenue  White Salmon WA 98672
+SEQUENCE:0
+SUMMARY:Community Development Committee
+UID:750
+URL:/common/modules/iCalendar/iCalendar.aspx?feed=calendar&catID=23
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:The Planning Commission guides White Salmon’s long-term growt
+ h and development by reviewing and recommending updates to the Comprehensi
+ ve Plan\, land use regulations\, and development policies that promote ord
+ erly growth\, protect community character\, and advance the community’s 
+ vision for the future.  https://www.whitesalmonwa.gov/calendar.aspx?EID=82
+ 7
+DTEND;TZID=America/Los_Angeles:20270310T193000
+DTSTAMP;TZID=America/Los_Angeles:20261202T072339
+DTSTART;TZID=America/Los_Angeles:20270310T173000
+LAST-MODIFIED;TZID=America/Los_Angeles:20261202T072339
+LOCATION:White Salmon Council Chambers - 119 NE Church Street  White Salmon
+  WA 98672
+SEQUENCE:0
+SUMMARY:Planning Commission Meeting
+UID:827
+URL:/common/modules/iCalendar/iCalendar.aspx?feed=calendar&catID=23
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:The Tree Board works to preserve and enhance White Salmon’s c
+ ommunity forest through planning for the protection\, planting\, maintenan
+ ce\, and responsible management of trees and shrubs in public spaces\, and
+  advises the City Council on tree-related policies and practices. https://
+ www.whitesalmonwa.gov/calendar.aspx?EID=737
+DTEND;TZID=America/Los_Angeles:20270308T170000
+DTSTAMP;TZID=America/Los_Angeles:20261202T070148
+DTSTART;TZID=America/Los_Angeles:20270308T160000
+LAST-MODIFIED;TZID=America/Los_Angeles:20261202T070148
+LOCATION:White Salmon City Hall - 100 N. Main Avenue  White Salmon WA 98672
+SEQUENCE:0
+SUMMARY:Tree Board
+UID:737
+URL:/common/modules/iCalendar/iCalendar.aspx?feed=calendar&catID=23
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION: https://www.whitesalmonwa.gov/calendar.aspx?EID=724
+DTEND;TZID=America/Los_Angeles:20270304T170000
+DTSTAMP;TZID=America/Los_Angeles:20261202T065853
+DTSTART;TZID=America/Los_Angeles:20270304T160000
+LAST-MODIFIED;TZID=America/Los_Angeles:20261202T065853
+LOCATION:White Salmon City Hall - 100 N. Main Avenue  White Salmon WA 98672
+SEQUENCE:0
+SUMMARY:Wildfire & Emergency Preparedness Committee
+UID:724
+URL:/common/modules/iCalendar/iCalendar.aspx?feed=calendar&catID=23
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:The City of White Salmon invites the public to attend City Coun
+ cil meetings\, either in person or via Zoom teleconference. Meeting detail
+ s including virtual attendance information will be posted closer to the me
+ eting date\, in compliance with RCW 42.30.077 https://www.whitesalmonwa.go
+ v/calendar.aspx?EID=814
+DTEND;TZID=America/Los_Angeles:20270303T200000
+DTSTAMP;TZID=America/Los_Angeles:20261202T071834
+DTSTART;TZID=America/Los_Angeles:20270303T180000
+LAST-MODIFIED;TZID=America/Los_Angeles:20261202T071834
+LOCATION:White Salmon Council Chambers - 119 NE Church Street  White Salmon
+  WA 98672
+SEQUENCE:0
+SUMMARY:City Council Regular Meeting
+UID:814
+URL:/common/modules/iCalendar/iCalendar.aspx?feed=calendar&catID=23
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:The Planning Commission guides White Salmon’s long-term growt
+ h and development by reviewing and recommending updates to the Comprehensi
+ ve Plan\, land use regulations\, and development policies that promote ord
+ erly growth\, protect community character\, and advance the community’s 
+ vision for the future. https://www.whitesalmonwa.gov/calendar.aspx?EID=838
+DTEND;TZID=America/Los_Angeles:20270224T193000
+DTSTAMP;TZID=America/Los_Angeles:20261202T072504
+DTSTART;TZID=America/Los_Angeles:20270224T173000
+LAST-MODIFIED;TZID=America/Los_Angeles:20261202T072504
+LOCATION:White Salmon Council Chambers - 119 NE Church Street  White Salmon
+  WA 98672
+SEQUENCE:0
+SUMMARY:Planning Commission Meeting
+UID:838
+URL:/common/modules/iCalendar/iCalendar.aspx?feed=calendar&catID=23
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:The City Operations Committee supports the effective delivery o
+ f essential municipal services and the long-term stewardship of public inf
+ rastructure by reviewing operational needs and advising the City Council o
+ n matters related to parks\, transportation\, water and wastewater utiliti
+ es\, public health and sanitation\, and public safety. https://www.whitesa
+ lmonwa.gov/calendar.aspx?EID=788
+DTEND;TZID=America/Los_Angeles:20270223T173000
+DTSTAMP;TZID=America/Los_Angeles:20261202T071042
+DTSTART;TZID=America/Los_Angeles:20270223T163000
+LAST-MODIFIED;TZID=America/Los_Angeles:20261202T071042
+LOCATION:White Salmon City Hall - 100 N. Main Avenue  White Salmon WA 98672
+SEQUENCE:0
+SUMMARY:City Operations Committee
+UID:788
+URL:/common/modules/iCalendar/iCalendar.aspx?feed=calendar&catID=23
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:The Personnel & Finance Committee supports the City’s fiscal 
+ health and responsible stewardship of public resources by reviewing propos
+ ed budgets\, advising the City Council on financial affairs and budget-rel
+ ated personnel matters\, and making recommendations to inform sound fiscal
+  decision-making. https://www.whitesalmonwa.gov/calendar.aspx?EID=775
+DTEND;TZID=America/Los_Angeles:20270222T170000
+DTSTAMP;TZID=America/Los_Angeles:20261202T070900
+DTSTART;TZID=America/Los_Angeles:20270222T160000
+LAST-MODIFIED;TZID=America/Los_Angeles:20261202T070900
+LOCATION:Virtual -   White Salmon WA 98672
+SEQUENCE:0
+SUMMARY:Personnel & Finance Committee
+UID:775
+URL:/common/modules/iCalendar/iCalendar.aspx?feed=calendar&catID=23
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:The City of White Salmon invites the public to attend City Coun
+ cil meetings\, either in person or via Zoom teleconference. Meeting detail
+ s including virtual attendance information will be posted closer to the me
+ eting date\, in compliance with RCW 42.30.077 \n \n https://www.whitesalmo
+ nwa.gov/calendar.aspx?EID=801
+DTEND;TZID=America/Los_Angeles:20270217T200000
+DTSTAMP;TZID=America/Los_Angeles:20261202T071641
+DTSTART;TZID=America/Los_Angeles:20270217T180000
+LAST-MODIFIED;TZID=America/Los_Angeles:20261202T071641
+LOCATION:White Salmon Council Chambers - 119 NE Church Street  White Salmon
+  WA 98672
+SEQUENCE:0
+SUMMARY:City Council Regular Meeting
+UID:801
+URL:/common/modules/iCalendar/iCalendar.aspx?feed=calendar&catID=23
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:The CityLAB Board harnesses community knowledge\, creativity\, 
+ and diverse perspectives to advise the City Council on policies and initia
+ tives that advance White Salmon’s long-term vision\, with particular emp
+ hasis on climate action\, environmental sustainability\, equity\, inclusiv
+ ity\, and fostering an age-friendly community. https://www.whitesalmonwa.g
+ ov/calendar.aspx?EID=762
+DTEND;TZID=America/Los_Angeles:20270215T190000
+DTSTAMP;TZID=America/Los_Angeles:20261202T070714
+DTSTART;TZID=America/Los_Angeles:20270215T180000
+LAST-MODIFIED;TZID=America/Los_Angeles:20261202T070714
+LOCATION:White Salmon City Hall - 100 N. Main Avenue  White Salmon WA 98672
+SEQUENCE:0
+SUMMARY:CityLAB Board
+UID:762
+URL:/common/modules/iCalendar/iCalendar.aspx?feed=calendar&catID=23
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:The Community Development Committee works to enhance White Salm
+ on’s economic vitality\, cultural vibrancy\, and quality of life by iden
+ tifying opportunities and advising the City Council and Planning Commissio
+ n on matters related to tourism\, business development\, public property\,
+  arts and culture\, and community engagement. https://www.whitesalmonwa.go
+ v/calendar.aspx?EID=749
+DTEND;TZID=America/Los_Angeles:20270215T180000
+DTSTAMP;TZID=America/Los_Angeles:20261202T070512
+DTSTART;TZID=America/Los_Angeles:20270215T170000
+LAST-MODIFIED;TZID=America/Los_Angeles:20261202T070512
+LOCATION:White Salmon City Hall - 100 N. Main Avenue  White Salmon WA 98672
+SEQUENCE:0
+SUMMARY:Community Development Committee
+UID:749
+URL:/common/modules/iCalendar/iCalendar.aspx?feed=calendar&catID=23
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:The Planning Commission guides White Salmon’s long-term growt
+ h and development by reviewing and recommending updates to the Comprehensi
+ ve Plan\, land use regulations\, and development policies that promote ord
+ erly growth\, protect community character\, and advance the community’s 
+ vision for the future.  https://www.whitesalmonwa.gov/calendar.aspx?EID=82
+ 6
+DTEND;TZID=America/Los_Angeles:20270210T193000
+DTSTAMP;TZID=America/Los_Angeles:20261202T072339
+DTSTART;TZID=America/Los_Angeles:20270210T173000
+LAST-MODIFIED;TZID=America/Los_Angeles:20261202T072339
+LOCATION:White Salmon Council Chambers - 119 NE Church Street  White Salmon
+  WA 98672
+SEQUENCE:0
+SUMMARY:Planning Commission Meeting
+UID:826
+URL:/common/modules/iCalendar/iCalendar.aspx?feed=calendar&catID=23
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:The Tree Board works to preserve and enhance White Salmon’s c
+ ommunity forest through planning for the protection\, planting\, maintenan
+ ce\, and responsible management of trees and shrubs in public spaces\, and
+  advises the City Council on tree-related policies and practices. https://
+ www.whitesalmonwa.gov/calendar.aspx?EID=736
+DTEND;TZID=America/Los_Angeles:20270208T170000
+DTSTAMP;TZID=America/Los_Angeles:20261202T070148
+DTSTART;TZID=America/Los_Angeles:20270208T160000
+LAST-MODIFIED;TZID=America/Los_Angeles:20261202T070148
+LOCATION:White Salmon City Hall - 100 N. Main Avenue  White Salmon WA 98672
+SEQUENCE:0
+SUMMARY:Tree Board
+UID:736
+URL:/common/modules/iCalendar/iCalendar.aspx?feed=calendar&catID=23
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION: https://www.whitesalmonwa.gov/calendar.aspx?EID=723
+DTEND;TZID=America/Los_Angeles:20270204T170000
+DTSTAMP;TZID=America/Los_Angeles:20261202T065853
+DTSTART;TZID=America/Los_Angeles:20270204T160000
+LAST-MODIFIED;TZID=America/Los_Angeles:20261202T065853
+LOCATION:White Salmon City Hall - 100 N. Main Avenue  White Salmon WA 98672
+SEQUENCE:0
+SUMMARY:Wildfire & Emergency Preparedness Committee
+UID:723
+URL:/common/modules/iCalendar/iCalendar.aspx?feed=calendar&catID=23
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:The City of White Salmon invites the public to attend City Coun
+ cil meetings\, either in person or via Zoom teleconference. Meeting detail
+ s including virtual attendance information will be posted closer to the me
+ eting date\, in compliance with RCW 42.30.077 https://www.whitesalmonwa.go
+ v/calendar.aspx?EID=813
+DTEND;TZID=America/Los_Angeles:20270203T200000
+DTSTAMP;TZID=America/Los_Angeles:20261202T071834
+DTSTART;TZID=America/Los_Angeles:20270203T180000
+LAST-MODIFIED;TZID=America/Los_Angeles:20261202T071834
+LOCATION:White Salmon Council Chambers - 119 NE Church Street  White Salmon
+  WA 98672
+SEQUENCE:0
+SUMMARY:City Council Regular Meeting
+UID:813
+URL:/common/modules/iCalendar/iCalendar.aspx?feed=calendar&catID=23
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:The Planning Commission guides White Salmon’s long-term growt
+ h and development by reviewing and recommending updates to the Comprehensi
+ ve Plan\, land use regulations\, and development policies that promote ord
+ erly growth\, protect community character\, and advance the community’s 
+ vision for the future. https://www.whitesalmonwa.gov/calendar.aspx?EID=837
+DTEND;TZID=America/Los_Angeles:20270127T193000
+DTSTAMP;TZID=America/Los_Angeles:20261202T072504
+DTSTART;TZID=America/Los_Angeles:20270127T173000
+LAST-MODIFIED;TZID=America/Los_Angeles:20261202T072504
+LOCATION:White Salmon Council Chambers - 119 NE Church Street  White Salmon
+  WA 98672
+SEQUENCE:0
+SUMMARY:Planning Commission Meeting
+UID:837
+URL:/common/modules/iCalendar/iCalendar.aspx?feed=calendar&catID=23
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:The City Operations Committee supports the effective delivery o
+ f essential municipal services and the long-term stewardship of public inf
+ rastructure by reviewing operational needs and advising the City Council o
+ n matters related to parks\, transportation\, water and wastewater utiliti
+ es\, public health and sanitation\, and public safety. https://www.whitesa
+ lmonwa.gov/calendar.aspx?EID=787
+DTEND;TZID=America/Los_Angeles:20270126T173000
+DTSTAMP;TZID=America/Los_Angeles:20261202T071042
+DTSTART;TZID=America/Los_Angeles:20270126T163000
+LAST-MODIFIED;TZID=America/Los_Angeles:20261202T071042
+LOCATION:White Salmon City Hall - 100 N. Main Avenue  White Salmon WA 98672
+SEQUENCE:0
+SUMMARY:City Operations Committee
+UID:787
+URL:/common/modules/iCalendar/iCalendar.aspx?feed=calendar&catID=23
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:The Personnel & Finance Committee supports the City’s fiscal 
+ health and responsible stewardship of public resources by reviewing propos
+ ed budgets\, advising the City Council on financial affairs and budget-rel
+ ated personnel matters\, and making recommendations to inform sound fiscal
+  decision-making. https://www.whitesalmonwa.gov/calendar.aspx?EID=774
+DTEND;TZID=America/Los_Angeles:20270125T170000
+DTSTAMP;TZID=America/Los_Angeles:20261202T070900
+DTSTART;TZID=America/Los_Angeles:20270125T160000
+LAST-MODIFIED;TZID=America/Los_Angeles:20261202T070900
+LOCATION:Virtual -   White Salmon WA 98672
+SEQUENCE:0
+SUMMARY:Personnel & Finance Committee
+UID:774
+URL:/common/modules/iCalendar/iCalendar.aspx?feed=calendar&catID=23
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:The City of White Salmon invites the public to attend City Coun
+ cil meetings\, either in person or via Zoom teleconference. Meeting detail
+ s including virtual attendance information will be posted closer to the me
+ eting date\, in compliance with RCW 42.30.077 \n \n https://www.whitesalmo
+ nwa.gov/calendar.aspx?EID=800
+DTEND;TZID=America/Los_Angeles:20270120T200000
+DTSTAMP;TZID=America/Los_Angeles:20261202T071641
+DTSTART;TZID=America/Los_Angeles:20270120T180000
+LAST-MODIFIED;TZID=America/Los_Angeles:20261202T071641
+LOCATION:White Salmon Council Chambers - 119 NE Church Street  White Salmon
+  WA 98672
+SEQUENCE:0
+SUMMARY:City Council Regular Meeting
+UID:800
+URL:/common/modules/iCalendar/iCalendar.aspx?feed=calendar&catID=23
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:The CityLAB Board harnesses community knowledge\, creativity\, 
+ and diverse perspectives to advise the City Council on policies and initia
+ tives that advance White Salmon’s long-term vision\, with particular emp
+ hasis on climate action\, environmental sustainability\, equity\, inclusiv
+ ity\, and fostering an age-friendly community. https://www.whitesalmonwa.g
+ ov/calendar.aspx?EID=761
+DTEND;TZID=America/Los_Angeles:20270118T190000
+DTSTAMP;TZID=America/Los_Angeles:20261202T070714
+DTSTART;TZID=America/Los_Angeles:20270118T180000
+LAST-MODIFIED;TZID=America/Los_Angeles:20261202T070714
+LOCATION:White Salmon City Hall - 100 N. Main Avenue  White Salmon WA 98672
+SEQUENCE:0
+SUMMARY:CityLAB Board
+UID:761
+URL:/common/modules/iCalendar/iCalendar.aspx?feed=calendar&catID=23
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:The Community Development Committee works to enhance White Salm
+ on’s economic vitality\, cultural vibrancy\, and quality of life by iden
+ tifying opportunities and advising the City Council and Planning Commissio
+ n on matters related to tourism\, business development\, public property\,
+  arts and culture\, and community engagement. https://www.whitesalmonwa.go
+ v/calendar.aspx?EID=748
+DTEND;TZID=America/Los_Angeles:20270118T180000
+DTSTAMP;TZID=America/Los_Angeles:20261202T070512
+DTSTART;TZID=America/Los_Angeles:20270118T170000
+LAST-MODIFIED;TZID=America/Los_Angeles:20261202T070512
+LOCATION:White Salmon City Hall - 100 N. Main Avenue  White Salmon WA 98672
+SEQUENCE:0
+SUMMARY:Community Development Committee
+UID:748
+URL:/common/modules/iCalendar/iCalendar.aspx?feed=calendar&catID=23
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:The Planning Commission guides White Salmon’s long-term growt
+ h and development by reviewing and recommending updates to the Comprehensi
+ ve Plan\, land use regulations\, and development policies that promote ord
+ erly growth\, protect community character\, and advance the community’s 
+ vision for the future.  https://www.whitesalmonwa.gov/calendar.aspx?EID=82
+ 5
+DTEND;TZID=America/Los_Angeles:20270113T193000
+DTSTAMP;TZID=America/Los_Angeles:20261202T072339
+DTSTART;TZID=America/Los_Angeles:20270113T173000
+LAST-MODIFIED;TZID=America/Los_Angeles:20261202T072339
+LOCATION:White Salmon Council Chambers - 119 NE Church Street  White Salmon
+  WA 98672
+SEQUENCE:0
+SUMMARY:Planning Commission Meeting
+UID:825
+URL:/common/modules/iCalendar/iCalendar.aspx?feed=calendar&catID=23
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:The Tree Board works to preserve and enhance White Salmon’s c
+ ommunity forest through planning for the protection\, planting\, maintenan
+ ce\, and responsible management of trees and shrubs in public spaces\, and
+  advises the City Council on tree-related policies and practices. https://
+ www.whitesalmonwa.gov/calendar.aspx?EID=735
+DTEND;TZID=America/Los_Angeles:20270111T170000
+DTSTAMP;TZID=America/Los_Angeles:20261202T070148
+DTSTART;TZID=America/Los_Angeles:20270111T160000
+LAST-MODIFIED;TZID=America/Los_Angeles:20261202T070148
+LOCATION:White Salmon City Hall - 100 N. Main Avenue  White Salmon WA 98672
+SEQUENCE:0
+SUMMARY:Tree Board
+UID:735
+URL:/common/modules/iCalendar/iCalendar.aspx?feed=calendar&catID=23
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION: https://www.whitesalmonwa.gov/calendar.aspx?EID=722
+DTEND;TZID=America/Los_Angeles:20270107T170000
+DTSTAMP;TZID=America/Los_Angeles:20261202T065853
+DTSTART;TZID=America/Los_Angeles:20270107T160000
+LAST-MODIFIED;TZID=America/Los_Angeles:20261202T065853
+LOCATION:White Salmon City Hall - 100 N. Main Avenue  White Salmon WA 98672
+SEQUENCE:0
+SUMMARY:Wildfire & Emergency Preparedness Committee
+UID:722
+URL:/common/modules/iCalendar/iCalendar.aspx?feed=calendar&catID=23
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:The City of White Salmon invites the public to attend City Coun
+ cil meetings\, either in person or via Zoom teleconference. Meeting detail
+ s including virtual attendance information will be posted closer to the me
+ eting date\, in compliance with RCW 42.30.077 https://www.whitesalmonwa.go
+ v/calendar.aspx?EID=812
+DTEND;TZID=America/Los_Angeles:20270106T200000
+DTSTAMP;TZID=America/Los_Angeles:20261202T071834
+DTSTART;TZID=America/Los_Angeles:20270106T180000
+LAST-MODIFIED;TZID=America/Los_Angeles:20261202T071834
+LOCATION:White Salmon Council Chambers - 119 NE Church Street  White Salmon
+  WA 98672
+SEQUENCE:0
+SUMMARY:City Council Regular Meeting
+UID:812
+URL:/common/modules/iCalendar/iCalendar.aspx?feed=calendar&catID=23
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:The Personnel & Finance Committee supports the City’s fiscal 
+ health and responsible stewardship of public resources by reviewing propos
+ ed budgets\, advising the City Council on financial affairs and budget-rel
+ ated personnel matters\, and making recommendations to inform sound fiscal
+  decision-making. https://www.whitesalmonwa.gov/calendar.aspx?EID=773
+DTEND;TZID=America/Los_Angeles:20261228T170000
+DTSTAMP;TZID=America/Los_Angeles:20261202T070900
+DTSTART;TZID=America/Los_Angeles:20261228T160000
+LAST-MODIFIED;TZID=America/Los_Angeles:20261202T070900
+LOCATION:Virtual -   White Salmon WA 98672
+SEQUENCE:0
+SUMMARY:Personnel & Finance Committee
+UID:773
+URL:/common/modules/iCalendar/iCalendar.aspx?feed=calendar&catID=23
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:The City Operations Committee supports the effective delivery o
+ f essential municipal services and the long-term stewardship of public inf
+ rastructure by reviewing operational needs and advising the City Council o
+ n matters related to parks\, transportation\, water and wastewater utiliti
+ es\, public health and sanitation\, and public safety. https://www.whitesa
+ lmonwa.gov/calendar.aspx?EID=786
+DTEND;TZID=America/Los_Angeles:20261222T173000
+DTSTAMP;TZID=America/Los_Angeles:20261202T071042
+DTSTART;TZID=America/Los_Angeles:20261222T163000
+LAST-MODIFIED;TZID=America/Los_Angeles:20261202T071042
+LOCATION:White Salmon City Hall - 100 N. Main Avenue  White Salmon WA 98672
+SEQUENCE:0
+SUMMARY:City Operations Committee
+UID:786
+URL:/common/modules/iCalendar/iCalendar.aspx?feed=calendar&catID=23
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:The CityLAB Board harnesses community knowledge\, creativity\, 
+ and diverse perspectives to advise the City Council on policies and initia
+ tives that advance White Salmon’s long-term vision\, with particular emp
+ hasis on climate action\, environmental sustainability\, equity\, inclusiv
+ ity\, and fostering an age-friendly community. https://www.whitesalmonwa.g
+ ov/calendar.aspx?EID=760
+DTEND;TZID=America/Los_Angeles:20261221T190000
+DTSTAMP;TZID=America/Los_Angeles:20261202T070714
+DTSTART;TZID=America/Los_Angeles:20261221T180000
+LAST-MODIFIED;TZID=America/Los_Angeles:20261202T070714
+LOCATION:White Salmon City Hall - 100 N. Main Avenue  White Salmon WA 98672
+SEQUENCE:0
+SUMMARY:CityLAB Board
+UID:760
+URL:/common/modules/iCalendar/iCalendar.aspx?feed=calendar&catID=23
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:The Community Development Committee works to enhance White Salm
+ on’s economic vitality\, cultural vibrancy\, and quality of life by iden
+ tifying opportunities and advising the City Council and Planning Commissio
+ n on matters related to tourism\, business development\, public property\,
+  arts and culture\, and community engagement. https://www.whitesalmonwa.go
+ v/calendar.aspx?EID=747
+DTEND;TZID=America/Los_Angeles:20261221T180000
+DTSTAMP;TZID=America/Los_Angeles:20261202T070512
+DTSTART;TZID=America/Los_Angeles:20261221T170000
+LAST-MODIFIED;TZID=America/Los_Angeles:20261202T070512
+LOCATION:White Salmon City Hall - 100 N. Main Avenue  White Salmon WA 98672
+SEQUENCE:0
+SUMMARY:Community Development Committee
+UID:747
+URL:/common/modules/iCalendar/iCalendar.aspx?feed=calendar&catID=23
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:The City of White Salmon invites the public to attend City Coun
+ cil meetings\, either in person or via Zoom teleconference. Meeting detail
+ s including virtual attendance information will be posted closer to the me
+ eting date\, in compliance with RCW 42.30.077 \n \n https://www.whitesalmo
+ nwa.gov/calendar.aspx?EID=799
+DTEND;TZID=America/Los_Angeles:20261216T200000
+DTSTAMP;TZID=America/Los_Angeles:20261202T071641
+DTSTART;TZID=America/Los_Angeles:20261216T180000
+LAST-MODIFIED;TZID=America/Los_Angeles:20261202T071641
+LOCATION:White Salmon Council Chambers - 119 NE Church Street  White Salmon
+  WA 98672
+SEQUENCE:0
+SUMMARY:City Council Regular Meeting
+UID:799
+URL:/common/modules/iCalendar/iCalendar.aspx?feed=calendar&catID=23
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:The Tree Board works to preserve and enhance White Salmon’s c
+ ommunity forest through planning for the protection\, planting\, maintenan
+ ce\, and responsible management of trees and shrubs in public spaces\, and
+  advises the City Council on tree-related policies and practices. https://
+ www.whitesalmonwa.gov/calendar.aspx?EID=734
+DTEND;TZID=America/Los_Angeles:20261214T170000
+DTSTAMP;TZID=America/Los_Angeles:20261202T070148
+DTSTART;TZID=America/Los_Angeles:20261214T160000
+LAST-MODIFIED;TZID=America/Los_Angeles:20261202T070148
+LOCATION:White Salmon City Hall - 100 N. Main Avenue  White Salmon WA 98672
+SEQUENCE:0
+SUMMARY:Tree Board
+UID:734
+URL:/common/modules/iCalendar/iCalendar.aspx?feed=calendar&catID=23
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:The Planning Commission guides White Salmon’s long-term growt
+ h and development by reviewing and recommending updates to the Comprehensi
+ ve Plan\, land use regulations\, and development policies that promote ord
+ erly growth\, protect community character\, and advance the community’s 
+ vision for the future.  https://www.whitesalmonwa.gov/calendar.aspx?EID=82
+ 4
+DTEND;TZID=America/Los_Angeles:20261209T193000
+DTSTAMP;TZID=America/Los_Angeles:20261202T072339
+DTSTART;TZID=America/Los_Angeles:20261209T173000
+LAST-MODIFIED;TZID=America/Los_Angeles:20261202T072339
+LOCATION:White Salmon Council Chambers - 119 NE Church Street  White Salmon
+  WA 98672
+SEQUENCE:0
+SUMMARY:Planning Commission Meeting
+UID:824
+URL:/common/modules/iCalendar/iCalendar.aspx?feed=calendar&catID=23
+END:VEVENT
+END:VCALENDAR

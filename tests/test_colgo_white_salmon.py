@@ -1,43 +1,3 @@
-"""
-Tests for all White Salmon spiders (city_scrapers/spiders/colgo_white_salmon.py).
-The calendar host, start requests and failure reporting are tested in
-test_colgo_white_salmon_source.py.
-
-Every spider requests the same unfiltered calendar
-(field_microsite_tid_1=All) and keeps only the meeting links that contain its
-meeting_keyword.
-
-Calendar fixtures:
-    colgo_white_salmon_all_calendar_2026_10.html
-        https://legacywhitesalmonwa.teammunicode.com/calendar/month/2026-10
-        ?field_microsite_tid=All&field_microsite_tid_1=All fetched on
-        2026-11-09. This is the calendar the spiders read.
-    colgo_white_salmon_legacy_calendar_2026_10.html
-        The same month with the City Council filter (field_microsite_tid_1=27),
-        fetched on 2026-10-19.
-    colgo_white_salmon_city_council_calendar.html
-        2025-01 with the City Council filter, from www.whitesalmonwa.gov.
-    colgo_white_salmon_planning_calendar.html
-        Hand-written page with one Planning Commission meeting.
-    colgo_white_salmon_all_calendar_2025_06.html
-        2025-06 with field_microsite_tid_1=All, fetched on 2026-11-09. It lists
-        community-development-committee-meeting-42 and -44, two pages for the
-        same 2025-06-30 17:30 meeting; only -44 has the agenda. Both pages are
-        saved as colgo_white_salmon_community_development_detail_{42,44}.html.
-    colgo_white_salmon_citylab_board_canceled_detail.html
-        citylab-board-meeting-–-canceled, fetched on 2026-11-09. Its title has
-        an en dash: "CityLab Board Meeting – Canceled".
-
-The City Council filter also lists the Tree Board, CityLAB Board and committee
-meetings, but not Planning Commission meetings.
-
-The calendar has no Civil Service Commission meetings: a check on 2026-11-09 of
-every month the spider requests (2023-11 through 2027-11) found 378 meetings,
-none of them Civil Service. The commission only appears as a filter option.
-None of the fixtures has a Lodging Tax or Wildfire and Emergency Preparedness
-meeting that matches those spiders' keywords.
-"""
-
 from datetime import datetime
 from os.path import dirname, join
 from unittest.mock import MagicMock
@@ -50,19 +10,18 @@ from city_scrapers_core.constants import (
     COMMISSION,
     COMMITTEE,
     PASSED,
+    TENTATIVE,
 )
 from city_scrapers_core.utils import file_response
 from freezegun import freeze_time
 
+from city_scrapers.mixins.colgo_white_salmon import CITY_HALL, COUNCIL_CHAMBERS, VIRTUAL
 from city_scrapers.spiders import colgo_white_salmon
 from city_scrapers.spiders.colgo_white_salmon import spider_configs
 
 LEGACY_HOST = "https://legacywhitesalmonwa.teammunicode.com"
 
-LOCATION = {
-    "name": "City's Council Chambers",
-    "address": "119 NE Church Ave, White Salmon, WA 98672",
-}
+CIVICPLUS_ICAL = "colgo_white_salmon_civicplus_calendar.ics"
 
 
 def _path(filename):
@@ -80,6 +39,9 @@ def _spider(class_name):
     return getattr(colgo_white_salmon, class_name)()
 
 
+# Legacy calendar months; all_* use field_microsite_tid_1=All like the spiders,
+# council_* the City Council filter (27), planning_2025_01 is hand-written.
+# The civicplus .ics is the CivicPlus Meetings feed fetched on 2026-12-07.
 CALENDARS = {
     "all_2026_10": ("colgo_white_salmon_all_calendar_2026_10.html", "2026-10"),
     "council_2026_10": ("colgo_white_salmon_legacy_calendar_2026_10.html", "2026-10"),
@@ -114,12 +76,11 @@ CLASSIFICATIONS = {
 }
 
 
-# Bodies that may have no meetings on the calendar; every other spider reports
+# Bodies with no meetings on either calendar; every other spider reports
 # an error to Sentry when a run finds 0 meetings
 ALLOW_NO_MEETINGS = {
     "ColgoWhiteSalmonCivilServiceSpider",
     "ColgoWhiteSalmonLodgingTaxSpider",
-    "ColgoWhiteSalmonWildfireEmergencyPreparednessSpider",
 }
 
 
@@ -133,6 +94,9 @@ def test_spider_attributes(class_name):
     assert spider.name.startswith("colgo_white_salmon_")
     assert spider.classification == CLASSIFICATIONS[class_name]
     assert spider.meeting_keyword
+    assert spider.civicplus_keyword
+    assert spider.default_title
+    assert spider.location in (COUNCIL_CHAMBERS, CITY_HALL, VIRTUAL)
     assert not hasattr(spider, "agency_id")
     assert spider.allow_no_meetings is (class_name in ALLOW_NO_MEETINGS)
 
@@ -301,7 +265,7 @@ def test_meeting_detail(class_name):
     assert item["time_notes"] == ""
     assert item["id"] == case["id"]
     assert item["status"] == PASSED
-    assert item["location"] == LOCATION
+    assert item["location"] == COUNCIL_CHAMBERS
     assert item["source"] == case["url"]
     for title in case["links"]:
         assert any(link["title"] == title for link in item["links"])
@@ -415,3 +379,145 @@ def test_title_en_dash_is_removed():
     assert items[0]["title"] == "CityLab Board Meeting Canceled"
     assert items[0]["start"] == datetime(2025, 9, 15, 18, 0)
     assert items[0]["status"] == CANCELLED
+
+
+# ============================================================================
+# CivicPlus calendar
+# ============================================================================
+CIVICPLUS_URL = (
+    "https://www.whitesalmonwa.gov/common/modules/iCalendar/iCalendar.aspx"
+    "?catID=23&feed=calendar"
+)
+CIVICPLUS_COUNTS = {
+    "ColgoWhiteSalmonCityCouncilSpider": 25,
+    "ColgoWhiteSalmonCivilServiceSpider": 0,
+    "ColgoWhiteSalmonPlanningSpider": 25,
+    "ColgoWhiteSalmonPersonnelFinanceSpider": 13,
+    "ColgoWhiteSalmonCityOperationsSpider": 13,
+    "ColgoWhiteSalmonCommunityDevelopmentSpider": 13,
+    "ColgoWhiteSalmonLodgingTaxSpider": 0,
+    "ColgoWhiteSalmonTreeBoardSpider": 13,
+    "ColgoWhiteSalmonCityLABBoardSpider": 13,
+    "ColgoWhiteSalmonWildfireEmergencyPreparednessSpider": 12,
+}
+
+
+def _civicplus_spider(class_name):
+    spider = _spider(class_name)
+    spider.crawler = MagicMock()
+    response = file_response(_path(CIVICPLUS_ICAL), url=CIVICPLUS_URL)
+    with freeze_time("2026-12-07"):
+        requests = list(spider.parse_civicplus(response))
+    return spider, requests
+
+
+def _finish_calendar(spider, legacy_starts=()):
+    spider._calendar_requested = 1
+    spider._legacy_starts = set(legacy_starts)
+    with freeze_time("2026-12-07"):
+        return list(spider._calendar_page_done())
+
+
+def test_every_civicplus_event_belongs_to_one_spider():
+    assert sum(CIVICPLUS_COUNTS.values()) == 127
+
+
+@pytest.mark.parametrize("class_name", sorted(CIVICPLUS_COUNTS))
+def test_civicplus_events_matched(class_name):
+    spider, requests = _civicplus_spider(class_name)
+    assert spider._civicplus_events == 127
+    assert len(spider._civicplus) == CIVICPLUS_COUNTS[class_name]
+    assert len(requests) == 25
+    assert all("teammunicode.com/calendar/month/" in r.url for r in requests)
+
+
+@pytest.mark.parametrize(
+    "class_name,location",
+    [
+        ("ColgoWhiteSalmonCityCouncilSpider", COUNCIL_CHAMBERS),
+        ("ColgoWhiteSalmonPlanningSpider", COUNCIL_CHAMBERS),
+        ("ColgoWhiteSalmonTreeBoardSpider", CITY_HALL),
+        ("ColgoWhiteSalmonPersonnelFinanceSpider", VIRTUAL),
+    ],
+)
+def test_civicplus_location_matches_default(class_name, location):
+    spider, _ = _civicplus_spider(class_name)
+    assert {e["location"]["address"] for e in spider._civicplus.values()} == {
+        location["address"]
+    }
+    assert spider.location == location
+
+
+def test_civicplus_only_meeting():
+    spider, _ = _civicplus_spider("ColgoWhiteSalmonCityCouncilSpider")
+    items = _finish_calendar(spider, [datetime(2026, 12, 16, 18, 0)])
+
+    assert len(items) == 24
+    item = items[0]
+    assert item["title"] == "City Council Meeting"
+    assert item["start"] == datetime(2027, 1, 6, 18, 0)
+    assert item["end"] == datetime(2027, 1, 6, 20, 0)
+    assert item["location"] == COUNCIL_CHAMBERS
+    assert item["source"].startswith("https://www.whitesalmonwa.gov/Calendar.aspx?EID=")
+    assert item["links"] == []
+    assert item["status"] == TENTATIVE
+    assert item["id"] == (
+        "colgo_white_salmon_city_council/202701061800/x/city_council_meeting"
+    )
+    assert "City Council of White Salmon" in item["description"]
+    assert spider._meetings_parsed == 24
+
+
+def test_civicplus_meeting_on_legacy_date_with_other_time_is_skipped():
+    spider, _ = _civicplus_spider("ColgoWhiteSalmonCityCouncilSpider")
+    items = _finish_calendar(spider, [datetime(2026, 12, 16, 17, 0)])
+    assert datetime(2026, 12, 16, 18, 0) not in [i["start"] for i in items]
+    assert spider._date_conflicts == 1
+    spider.crawler.stats.inc_value.assert_any_call(
+        "white_salmon/date_conflicts", spider=spider
+    )
+
+
+def test_civicplus_meetings_wait_for_every_legacy_calendar_page():
+    spider, _ = _civicplus_spider("ColgoWhiteSalmonTreeBoardSpider")
+    spider._calendar_requested = 2
+    assert list(spider._calendar_page_done()) == []
+    with freeze_time("2026-12-07"):
+        assert len(list(spider._calendar_failed(MagicMock(value=Exception())))) == 13
+
+
+def test_legacy_meeting_takes_civicplus_location():
+    spider, _ = _civicplus_spider("ColgoWhiteSalmonPersonnelFinanceSpider")
+    start = datetime(2026, 12, 28, 16, 0)
+    assert start in spider._civicplus
+    spider._civicplus[start]["location"] = CITY_HALL
+    response = file_response(
+        _path("colgo_white_salmon_city_council_detail.html"),
+        url=f"{LEGACY_HOST}/citycouncil/page/personnel-and-finance-committee-36",
+    )
+    response.meta["calendar_start"] = "2026-12-28T16:00:00-08:00"
+    with freeze_time("2026-12-07"):
+        (item,) = spider.parse_meeting(response)
+    assert item["location"] == CITY_HALL
+    assert item["end"] == datetime(2026, 12, 28, 17, 0)
+    assert item["source"].startswith(LEGACY_HOST)
+
+
+def test_civicplus_special_meeting_keeps_its_title():
+    spider = _spider("ColgoWhiteSalmonCityCouncilSpider")
+    event = {
+        "summary": "City Council Special Meeting",
+        "end": None,
+        "location": COUNCIL_CHAMBERS,
+        "source": "https://www.whitesalmonwa.gov/Calendar.aspx?EID=1",
+    }
+    with freeze_time("2026-12-07"):
+        item = spider._civicplus_meeting(datetime(2027, 1, 2, 12, 0), event)
+    assert item["title"] == "City Council Special Meeting"
+
+
+def test_civicplus_location_parsing():
+    spider = _spider("ColgoWhiteSalmonTreeBoardSpider")
+    parse = spider._parse_civicplus_location
+    assert parse("Virtual -   White Salmon WA 98672") == VIRTUAL
+    assert parse("Somewhere odd") == CITY_HALL

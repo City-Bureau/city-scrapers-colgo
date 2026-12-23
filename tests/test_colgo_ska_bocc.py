@@ -25,6 +25,33 @@ parsed_items = [item for item in spider.parse(test_response)]
 freezer.stop()
 
 
+def test_timeouts_are_retried_4_times():
+    """A curl timeout from scrapy_impersonate is an OSError, which Scrapy's
+    RetryMiddleware retries: 4 times for this site instead of the default 2"""
+    from curl_cffi.requests.exceptions import Timeout
+    from scrapy.downloadermiddlewares.retry import RetryMiddleware
+    from scrapy.utils.test import get_crawler
+
+    # The spider's other custom settings install the asyncio reactor, which
+    # the test reactor doesn't allow, so only RETRY_TIMES is applied
+    retry_times = SkamaniaCountyMixin.custom_settings["RETRY_TIMES"]
+    crawler = get_crawler(settings_dict={"RETRY_TIMES": retry_times})
+    crawler.spider = SkamaniaBoccSpider()
+    crawler.spider.crawler = crawler
+    middleware = RetryMiddleware.from_crawler(crawler)
+    request = next(iter(crawler.spider.start_requests()))
+    error = Timeout("curl: (28) Operation timed out after 30001 milliseconds")
+
+    retries = 0
+    while True:
+        retry = middleware.process_exception(request, error, crawler.spider)
+        if retry is None:
+            break
+        retries += 1
+        request = retry
+    assert retries == 4
+
+
 def test_start_requests_impersonate():
     spider = SkamaniaBoccSpider()
     requests = list(spider.start_requests())

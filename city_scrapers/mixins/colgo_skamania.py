@@ -45,6 +45,11 @@ class SkamaniaCountyMixin(CityScrapersSpider, metaclass=SkamaniaCountyMixinMeta)
 
     custom_settings = {
         "ROBOTSTXT_OBEY": False,
+        # skamaniacounty.gov sometimes leaves requests unanswered until
+        # curl's 30s timeout (32-38 timeouts per run on 8 and 10 Dec 2026).
+        # Most succeed on a retry, but with Scrapy's default of 2 retries a
+        # few folders were dropped, so allow 4.
+        "RETRY_TIMES": 4,
         "TWISTED_REACTOR": "twisted.internet.asyncioreactor.AsyncioSelectorReactor",
         "USER_AGENT": None,
         "DOWNLOAD_HANDLERS": {
